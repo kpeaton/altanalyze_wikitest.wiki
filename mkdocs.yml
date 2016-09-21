@@ -4,4 +4,3 @@ pages:
     - 'Introduction': 'Home.md'
     - 'About': 'AboutUs.md'
     - 'Contact Us': 'ContactUs.md'
-docs_dir: '/'
