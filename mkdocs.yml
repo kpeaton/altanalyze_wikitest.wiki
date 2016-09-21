@@ -1,0 +1,7 @@
+site_name: AltAnalyze
+repo_url: https://github.com/kpeaton/altanalyze_wikitest/wiki
+pages:
+    - 'Introduction': 'Home.md'
+    - 'About': 'AboutUs.md'
+    - 'Contact Us': 'ContactUs.md'
+docs_dir: '/'
