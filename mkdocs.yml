@@ -1,9 +1,9 @@
 site_name: AltAnalyze
 repo_url: https://github.com/kpeaton/altanalyze_wikitest/wiki
 pages:
-    - Introduction: 'Home.md'
-    - About Us: 'AboutUs.md'
-    - Contact Us: 'ContactUs.md'
+    - 'Introduction': 'Home.md'
+    - 'About Us': 'AboutUs.md'
+    - 'Contact Us': 'ContactUs.md'
     - 'APT.md'
     - 'ASAnnotations.md'
     - 'AddNewSpecies.md'
@@ -152,3 +152,4 @@ pages:
     - 'multithreading.md'
     - 'proteomics.md'
     - 'setBioPython.md'
+docs_dir: '.'
