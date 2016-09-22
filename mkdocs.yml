@@ -6,3 +6,7 @@ pages:
 - 'Introduction': 'Home.md'
 - 'About Us': 'AboutUs.md'
 - 'Contact Us': 'ContactUs.md'
+- 'Wiki Page List':
+    - 'AddNewSpecies.md'
+    - 'AdjFoldChange.md'
+    - 'AffyExonArray.md'
