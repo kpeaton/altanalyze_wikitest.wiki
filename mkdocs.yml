@@ -7,6 +7,6 @@ pages:
 - About Us: 'AboutUs.md'
 - Contact Us: 'ContactUs.md'
 - Wiki Page List:
-    - 'AddNewSpecies.md'
+    - Adding a New Species: 'AddNewSpecies.md'
     - 'AdjFoldChange.md'
-    - 'AffyExonArray.md'
+    - Affymetrix Exon 1.0 array: 'AffyExonArray.md'
