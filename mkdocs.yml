@@ -2,11 +2,11 @@ site_name: AltAnalyze
 repo_url: https://github.com/kpeaton/altanalyze_wikitest/wiki
 docs_dir: ''
 pages:
-- 'Home': 'index.md'
-- 'Introduction': 'Home.md'
-- 'About Us': 'AboutUs.md'
-- 'Contact Us': 'ContactUs.md'
-- 'Wiki Page List':
+- Home: 'index.md'
+- Introduction: 'Home.md'
+- About Us: 'AboutUs.md'
+- Contact Us: 'ContactUs.md'
+- Wiki Page List:
     - 'AddNewSpecies.md'
     - 'AdjFoldChange.md'
     - 'AffyExonArray.md'
