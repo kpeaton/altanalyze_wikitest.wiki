@@ -21,4 +21,4 @@ Alternative exon analysis is currently compatible with the RNA-Seq unaligned and
 
 ## Updates
 
-For past and current updates, see [UpdateHistory](UpdateHistory.md) and [News](News.md).
+For past and current updates, see [UpdateHistory](UpdateHistory) and [News](News).
