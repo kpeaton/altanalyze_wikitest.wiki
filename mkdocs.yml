@@ -10,3 +10,4 @@ pages:
     - Adding a New Species: 'AddNewSpecies.md'
     - 'AdjFoldChange.md'
     - Affymetrix Exon 1.0 array: 'AffyExonArray.md'
+    - RNA Sequencing Data: 'RNASeq.md'
