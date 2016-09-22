@@ -1,2 +1,4 @@
 site_name: AltAnalyze
 repo_url: https://github.com/kpeaton/altanalyze_wikitest/wiki
+pages:
+- [Home.md, Introduction]
