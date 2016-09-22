@@ -152,4 +152,4 @@ pages:
     - 'multithreading.md'
     - 'proteomics.md'
     - 'setBioPython.md'
-docs_dir: '.'
+docs_dir: ''
