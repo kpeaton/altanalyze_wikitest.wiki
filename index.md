@@ -31,27 +31,27 @@
 - [Probe set Filtering](Algorithms#probe-set-filtering)
 - [Constitutive and gene expression calculation](Algorithms#constitutive-and-gene-expression-calculation)
 - [Alternative Splicing Prediction](Algorithms#alternative-splicing-prediction)
-- [Protein/RNA Inference Analysis](Algorithms#protein/rna-inference-analysis)
+- [Protein/RNA Inference Analysis](Algorithms#proteinrna-inference-analysis)
 - [Gene Annotation Assignment](Algorithms#gene-annotation-assignment)
 
 [Using R with AltAnalyze](UsingR)
 
-- Configuring R
+- [Configuring R](UsingR#configuring-r)
 
 [Software Infrastructure](SoftwareInfrastructure)
 
-- Overview
-- ExpressionBuilder Module
+- [Overview](SoftwareInfrastructure#overview)
+- [ExpressionBuilder Module](SoftwareInfrastructure#expressionbuilder-module)
 
 [Building AltAnalyze Annotation Files](BuildingAnnotationFiles)
 
-- Splicing Annotations and Protein Associations
-- Building Ensembl-Exon Associations
-- Extracting UniProt Protein Domain Annotations Overview
-- Extracting Ensembl Protein Domain Annotations Overview
-- Extracting microRNA Binding Annotations Overview
-- Inferring Protein-Exon Associations Overview
-- Required Files for Manual Update
+- [Splicing Annotations and Protein Associations](BuildingAnnotationFiles#splicing-annotations-and-protein-associations)
+- [Building Ensembl-Exon Associations](BuildingAnnotationFiles#building-ensembl-exon-associations)
+- [Extracting UniProt Protein Domain Annotations Overview](BuildingAnnotationFiles#extracting-uniprot-protein-domain-annotations-overview)
+- [Extracting Ensembl Protein Domain Annotations Overview](BuildingAnnotationFiles#extracting-ensembl-protein-domain-annotations-overview)
+- [Extracting microRNA Binding Annotations Overview](BuildingAnnotationFiles#extracting-microrna-binding-annotations-overview)
+- [Inferring Protein-Exon Associations Overview](BuildingAnnotationFiles#inferring-protein-exon-associations-overview)
+- [Required Files for Manual Update](BuildingAnnotationFiles#required-files-for-manual-update)
 
 [Evaluation of AltAnalyze Predictions](PredictionEvaluation)
 
