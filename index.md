@@ -34,7 +34,7 @@
 - Overview
 - ExpressionBuilder Module
 
-[Building AltAnalyze Annotation Files](BuildingFiles)
+[Building AltAnalyze Annotation Files](BuildingAnnotationFiles)
 - Splicing Annotations and Protein Associations
 - Building Ensembl-Exon Associations
 - Extracting UniProt Protein Domain Annotations Overview
