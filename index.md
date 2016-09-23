@@ -15,7 +15,7 @@
 - [Running AltAnalyze from Command-Line](RunningAltAnalyze#running-altanalyze-from-command-line)
 - [AltAnalyze Analysis Options](RunningAltAnalyze#altanalyze-analysis-options)
 - [Overview of Analysis Results](RunningAltAnalyze#overview-of-analysis-results)
-- [Additional à la carte Analyses](RunningAltAnalyze#additional-a-la-carte-analyses)
+- [Additional à la carte Analyses](RunningAltAnalyze#additional-à-la-carte-analyses)
 - [AltAnalyze Results Viewer](RunningAltAnalyze#altanalyze-results-viewer)
 
 [Algorithms](Algorithms)
