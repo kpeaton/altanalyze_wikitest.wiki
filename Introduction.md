@@ -17,6 +17,8 @@ For past and current updates, see [Update History](UpdateHistory) and [News](New
 
 # Implementation
 
+AltAnalyze is provided as a stand-alone application that can be run on Windows or Mac OS X operating systems, **without installation of any additional software**. This software is composed of a set of distinct modules written entirely in the programming language Python and distributed as stand-alone programs and source-code.  Python is a cross-platform compatible language; therefore, AltAnalyze can be run on any operating system that has Python and Tkinter for Python installed. On many operating systems, including Linux and any Mac OS X operating systems the necessary python components are included by default, however, on some operating systems, such as Ubuntu, Tkinter may need to be installed when using the graphical user interface. AltAnalyze can be run from either an intuitive graphic user interface or from the command-line. Additional source-code dependencies can be optionally installed to support additional visualization options. To run AltAnalyze from source-code, rather than through the compiled executables, see section 1.5 and 2.2 for more information. *Note*: some features may not be compatible with all executable operating system versions. 
+
 # Requirements
 
 # Installation
