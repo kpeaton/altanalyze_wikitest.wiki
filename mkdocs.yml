@@ -9,7 +9,7 @@ docs_dir: ''
 pages:
 - Home: 'index.md'
 - About Us: 'AboutUs.md'
-- Contact Us: 'ContactUs.md'
+- Contact Information: 'ContactUs.md'
 - Introduction: 'Introduction.md'
 - Running AltAnalyze: 'RunningAltAnalyze.md'
 - Algorithms: 'Algorithms.md'
