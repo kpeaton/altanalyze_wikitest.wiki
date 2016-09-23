@@ -1,6 +1,7 @@
 ![](http://www.altanalyze.org/help_files/image003.gif)
 
 [Introduction](Introduction)
+
 - [Program Description](Introduction#program-description)
 - [Updates](Introduction#updates)
 - [Implementation](Introduction#implementation)
@@ -10,6 +11,7 @@
 - [Help with AltAnalyze](Introduction#help-with-altanalyze)
 
 [Running AltAnalyze](RunningAltAnalyze)
+
 - [Where to Save Input Expression Files?](RunningAltAnalyze#where-to-save-input-expression-files)
 - [Beginning an AltAnalyze Run](RunningAltAnalyze#beginning-an-altanalyze-run)
 - [Running AltAnalyze from Command-Line](RunningAltAnalyze#running-altanalyze-from-command-line)
@@ -19,6 +21,7 @@
 - [AltAnalyze Results Viewer](RunningAltAnalyze#altanalyze-results-viewer)
 
 [Algorithms](Algorithms)
+
 - Default Methods
 - Algorithm Descriptions
 - Probe set Filtering
@@ -28,13 +31,16 @@
 - Gene Annotation Assignment
 
 [Using R with AltAnalyze](UsingR)
+
 - Configuring R
 
 [Software Infrastructure](SoftwareInfrastructure)
+
 - Overview
 - ExpressionBuilder Module
 
 [Building AltAnalyze Annotation Files](BuildingAnnotationFiles)
+
 - Splicing Annotations and Protein Associations
 - Building Ensembl-Exon Associations
 - Extracting UniProt Protein Domain Annotations Overview
