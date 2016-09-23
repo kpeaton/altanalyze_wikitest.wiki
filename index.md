@@ -1,5 +1,9 @@
 ![](http://www.altanalyze.org/help_files/image003.gif)
 
+[About Us](AboutUs)
+
+[Contact Information](ContactUs)
+
 [Introduction](Introduction)
 
 - [Program Description](Introduction#program-description)
