@@ -9,7 +9,7 @@
 - Pre-Processing, External Files and Applications
 - Help with AltAnalyze
 
-[Running AltAnalyze](Running)
+[Running AltAnalyze](RunningAltAnalyze)
 - Where to Save Input Expression Files?
 - Beginning an AltAnalyze Run
 - Running AltAnalyze from Command-Line
@@ -30,7 +30,7 @@
 [Using R with AltAnalyze](UsingR)
 - Configuring R
 
-[Software Infrastructure](Infrastructure)
+[Software Infrastructure](SoftwareInfrastructure)
 - Overview
 - ExpressionBuilder Module
 
