@@ -26,13 +26,13 @@
 
 [Algorithms](Algorithms)
 
-- Default Methods
-- Algorithm Descriptions
-- Probe set Filtering
-- Constitutive and gene expression calculation
-- Alternative Splicing Prediction
-- Protein/RNA Inference Analysis
-- Gene Annotation Assignment
+- [Default Methods](Algorithms#default-methods)
+- [Algorithm Descriptions](Algorithms#algorithm-descriptions)
+- [Probe set Filtering](Algorithms#probe-set-filtering)
+- [Constitutive and gene expression calculation](Algorithms#constitutive-and-gene-expression-calculation)
+- [Alternative Splicing Prediction](Algorithms#alternative-splicing-prediction)
+- [Protein/RNA Inference Analysis](Algorithms#protein/rna-inference-analysis)
+- [Gene Annotation Assignment](Algorithms#gene-annotation-assignment)
 
 [Using R with AltAnalyze](UsingR)
 
