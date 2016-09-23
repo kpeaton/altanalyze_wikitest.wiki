@@ -10,13 +10,13 @@
 - [Help with AltAnalyze](Introduction#help-with-altanalyze)
 
 [Running AltAnalyze](RunningAltAnalyze)
-- Where to Save Input Expression Files?
-- Beginning an AltAnalyze Run
-- Running AltAnalyze from Command-Line
-- AltAnalyze Analysis Options
-- Overview of Analysis Results
-- Additional à la carte Analyses
-- AltAnalyze Results Viewer
+- [Where to Save Input Expression Files?](RunningAltAnalyze#where-to-save-input-expression-files)
+- [Beginning an AltAnalyze Run](RunningAltAnalyze#beginning-an-altanalyze-run)
+- [Running AltAnalyze from Command-Line](RunningAltAnalyze#running-altanalyze-from-command-line)
+- [AltAnalyze Analysis Options](RunningAltAnalyze#altanalyze-analysis-options)
+- [Overview of Analysis Results](RunningAltAnalyze#overview-of-analysis-results)
+- [Additional à la carte Analyses](RunningAltAnalyze#additional-a-la-carte-analyses)
+- [AltAnalyze Results Viewer](RunningAltAnalyze#altanalyze-results-viewer)
 
 [Algorithms](Algorithms)
 - Default Methods
