@@ -6,8 +6,8 @@
 - [Implementation](Introduction#implementation)
 - [Requirements](Introduction#requirements)
 - [Installation](Introduction#installation)
-- Pre-Processing, External Files and Applications
-- Help with AltAnalyze
+- [Pre-Processing, External Files and Applications](Introduction#pre-processing-external-files-and-applications)
+- [Help with AltAnalyze](Introduction#help-with-altanalyze)
 
 [Running AltAnalyze](RunningAltAnalyze)
 - Where to Save Input Expression Files?
