@@ -14,7 +14,7 @@
 - [Pre-Processing, External Files and Applications](Introduction#pre-processing-external-files-and-applications)
 - [Help with AltAnalyze](Introduction#help-with-altanalyze)
 
-[2. Running AltAnalyze](RunningAltAnalyze)
+[1. Running AltAnalyze](RunningAltAnalyze)
 
 - [Where to Save Input Expression Files?](RunningAltAnalyze#where-to-save-input-expression-files)
 - [Running AltAnalyze from the Graphical User Interface](RunningAltAnalyze#running-altanalyze-from-the-graphical-user-interface)
