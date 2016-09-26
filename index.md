@@ -4,17 +4,17 @@
 
 [Contact Information](ContactUs)
 
-[1. Introduction](Introduction)
+[1 Introduction](Introduction)
 
-    - [Program Description](Introduction#program-description)
-    - [Updates](Introduction#updates)
-    - [Implementation](Introduction#implementation)
-    - [Requirements](Introduction#requirements)
-    - [Installation](Introduction#installation)
-    - [Pre-Processing, External Files and Applications](Introduction#pre-processing-external-files-and-applications)
-    - [Help with AltAnalyze](Introduction#help-with-altanalyze)
+- [Program Description](Introduction#program-description)
+- [Updates](Introduction#updates)
+- [Implementation](Introduction#implementation)
+- [Requirements](Introduction#requirements)
+- [Installation](Introduction#installation)
+- [Pre-Processing, External Files and Applications](Introduction#pre-processing-external-files-and-applications)
+- [Help with AltAnalyze](Introduction#help-with-altanalyze)
 
-[1. Running AltAnalyze](RunningAltAnalyze)
+[2. Running AltAnalyze](RunningAltAnalyze)
 
 - [Where to Save Input Expression Files?](RunningAltAnalyze#where-to-save-input-expression-files)
 - [Running AltAnalyze from the Graphical User Interface](RunningAltAnalyze#running-altanalyze-from-the-graphical-user-interface)
