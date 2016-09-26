@@ -82,6 +82,14 @@ There are many options in AltAnalyze, which allow the user to customize their ou
 
 1. **Establishing comparisons between groups** – Once sample-to-group relationships are added, the user can list which comparisons they wish to be performed ([Figure 2.6 Right](RunningAltAnalyze#figure-26)). For splicing and non-splicing arrays, folds and p-values will be calculated for each comparison for the gene expression summary file. For RNA-Seq read or splicing arrays, each comparison will be run in AltAnalyze to identify alternative exons. Thus, the more pairwise comparisons the longer the analysis. If the user designates to compare “all groups” and not designate a pairwise comparison, this window will not be displayed.
 
+1. **AltAnalyze status window** - While the AltAnalyze program is running, several intermediate results files will be created, including probe set or RNA-Seq read, gene and dataset level summaries (see [AltAnalyze Analysis Options](RunningAltAnalyze#altanalyze-analysis-options)). The results window ([Figure 2.7](RunningAltAnalyze#figure-27)) will indicate the progress of each analysis as it is running. When finished, AltAnalyze will prompt the user that the analysis is finished and a new “Continue” button will appear. A summary of results appears containing a basic summary of results from the analysis. This window contains buttons that will open the folder containing the results and suggestions for downstream interpretation and analysis. Selecting the button “Start DomainGraph in Cytoscape” will allow the user to directly open a bundled version of Cytoscape and DomainGraph (see [Analysis of AltAnalyze Results DomainGraph](ResultsAnalysis)). In addition to viewing the program report, this information is written to a time-stamped log text file in the user-defined output directory.
+
+    ### Figure 2.7
+    ![](statusGUI.jpg)
+
+    **AltAnalyze status:** The AltAnalyze status window will appear once all user options are defined. Analysis run-time will depend on the number of samples, comparisons and array type. (Top Left) Gene expression analysis results are shown for Affymetrix array data (alternative exon analysis omitted). Links to data plots (PNG files) are shown for the default selected QC, clustering and lineage analyses. (Top Right) Summary of alternative exon results is shown for an exon or junction-sensitive platform. (Bottom) By selecting the option **Start DomainGraph in Cytoscape**, users can immediately proceed to results visualization in DomainGraph at the level of transcripts, proteins, domains, exons and microRNA binding sites.
+    ***
+
 # Running AltAnalyze from the Command-Line
 
 # AltAnalyze Analysis Options
