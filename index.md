@@ -17,8 +17,8 @@
 [Running AltAnalyze](RunningAltAnalyze)
 
 - [Where to Save Input Expression Files?](RunningAltAnalyze#where-to-save-input-expression-files)
-- [Beginning an AltAnalyze Run](RunningAltAnalyze#beginning-an-altanalyze-run)
-- [Running AltAnalyze from Command-Line](RunningAltAnalyze#running-altanalyze-from-command-line)
+- [Running AltAnalyze from the Graphical User Interface](RunningAltAnalyze#running-altanalyze-from-the-graphical-user-interface)
+- [Running AltAnalyze from the Command-Line](RunningAltAnalyze#running-altanalyze-from-the-command-line)
 - [AltAnalyze Analysis Options](RunningAltAnalyze#altanalyze-analysis-options)
 - [Overview of Analysis Results](RunningAltAnalyze#overview-of-analysis-results)
 - [Additional à la carte Analyses](RunningAltAnalyze#additional-à-la-carte-analyses)
