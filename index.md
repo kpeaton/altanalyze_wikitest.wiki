@@ -6,9 +6,9 @@
 
 [1 Introduction](Introduction)
 
-- [Program Description](Introduction#program-description)
-- [Updates](Introduction#updates)
-- [Implementation](Introduction#implementation)
+- [1.1 Program Description](Introduction#program-description)
+- [1.2 Updates](Introduction#updates)
+- [1.3 Implementation](Introduction#implementation)
 - [Requirements](Introduction#requirements)
 - [Installation](Introduction#installation)
 - [Pre-Processing, External Files and Applications](Introduction#pre-processing-external-files-and-applications)
