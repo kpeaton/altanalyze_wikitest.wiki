@@ -6,13 +6,13 @@
 
 [1 Introduction](Introduction)
 
- 1 [Program Description](Introduction#program-description)
- 1 [Updates](Introduction#updates)
- 1 [Implementation](Introduction#implementation)
- 1 [Requirements](Introduction#requirements)
- 1 [Installation](Introduction#installation)
- 1 [Pre-Processing, External Files and Applications](Introduction#pre-processing-external-files-and-applications)
- 1 [Help with AltAnalyze](Introduction#help-with-altanalyze)
+1 [Program Description](Introduction#program-description)
+1 [Updates](Introduction#updates)
+1 [Implementation](Introduction#implementation)
+1 [Requirements](Introduction#requirements)
+1 [Installation](Introduction#installation)
+1 [Pre-Processing, External Files and Applications](Introduction#pre-processing-external-files-and-applications)
+1 [Help with AltAnalyze](Introduction#help-with-altanalyze)
 
 [1 Running AltAnalyze](RunningAltAnalyze)
 
