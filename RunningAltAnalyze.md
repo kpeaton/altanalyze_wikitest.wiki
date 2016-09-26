@@ -20,6 +20,8 @@ On Linux, download the Linux executable and python source code archive version o
 
 There are many options in AltAnalyze, which allow the user to customize their output, the types of analyses they run and the stringency of those analyses. The following sections show the sequential steps involved in running and navigating AltAnalyze. For detailed descriptions of each option, see [AltAnalyze Analysis Options](RunningAltAnalyze#altanalyze-analysis-options). Interactive tutorials for different analyses are provided from the AltAnalyze website. ***Please note: if you will be using AltAnalyze on a machine that does NOT have internet access, follow instructions 1-5 below on an online machine and then copy the AltAnalyze program directory to an offline machine.***
 
+![](introGUI.gif)
+
 # Running AltAnalyze from the Command-Line
 
 # AltAnalyze Analysis Options
