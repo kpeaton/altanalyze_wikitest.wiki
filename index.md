@@ -16,42 +16,42 @@
 
 [2 Running AltAnalyze](RunningAltAnalyze)
 
-- [Where to Save Input Expression Files?](RunningAltAnalyze#where-to-save-input-expression-files)
-- [Running AltAnalyze from the Graphical User Interface](RunningAltAnalyze#running-altanalyze-from-the-graphical-user-interface)
-- [Running AltAnalyze from the Command-Line](RunningAltAnalyze#running-altanalyze-from-the-command-line)
-- [AltAnalyze Analysis Options](RunningAltAnalyze#altanalyze-analysis-options)
-- [Overview of Analysis Results](RunningAltAnalyze#overview-of-analysis-results)
-- [Additional à la carte Analyses](RunningAltAnalyze#additional-à-la-carte-analyses)
-- [AltAnalyze Results Viewer](RunningAltAnalyze#altanalyze-results-viewer)
+- [2.1 Where to Save Input Expression Files?](RunningAltAnalyze#where-to-save-input-expression-files)
+- [2.2 Running AltAnalyze from the Graphical User Interface](RunningAltAnalyze#running-altanalyze-from-the-graphical-user-interface)
+- [2.3 Running AltAnalyze from the Command-Line](RunningAltAnalyze#running-altanalyze-from-the-command-line)
+- [2.4 AltAnalyze Analysis Options](RunningAltAnalyze#altanalyze-analysis-options)
+- [2.5 Overview of Analysis Results](RunningAltAnalyze#overview-of-analysis-results)
+- [2.6 Additional à la carte Analyses](RunningAltAnalyze#additional-à-la-carte-analyses)
+- [2.7 AltAnalyze Results Viewer](RunningAltAnalyze#altanalyze-results-viewer)
 
 [3 Algorithms](Algorithms)
 
-- [Default Methods](Algorithms#default-methods)
-- [Algorithm Descriptions](Algorithms#algorithm-descriptions)
-- [Probe set Filtering](Algorithms#probe-set-filtering)
-- [Constitutive and gene expression calculation](Algorithms#constitutive-and-gene-expression-calculation)
-- [Alternative Splicing Prediction](Algorithms#alternative-splicing-prediction)
-- [Protein/RNA Inference Analysis](Algorithms#proteinrna-inference-analysis)
-- [Gene Annotation Assignment](Algorithms#gene-annotation-assignment)
+- [3.1 Default Methods](Algorithms#default-methods)
+- [3.2 Algorithm Descriptions](Algorithms#algorithm-descriptions)
+- [3.3 Probe set Filtering](Algorithms#probe-set-filtering)
+- [3.4 Constitutive and gene expression calculation](Algorithms#constitutive-and-gene-expression-calculation)
+- [3.5 Alternative Splicing Prediction](Algorithms#alternative-splicing-prediction)
+- [3.6 Protein/RNA Inference Analysis](Algorithms#proteinrna-inference-analysis)
+- [3.7 Gene Annotation Assignment](Algorithms#gene-annotation-assignment)
 
 [4 Using R with AltAnalyze](UsingR)
 
-- [Configuring R](UsingR#configuring-r)
+- [4.1 Configuring R](UsingR#configuring-r)
 
 [5 Software Infrastructure](SoftwareInfrastructure)
 
-- [Overview](SoftwareInfrastructure#overview)
-- [ExpressionBuilder Module](SoftwareInfrastructure#expressionbuilder-module)
+- [5.1 Overview](SoftwareInfrastructure#overview)
+- [5.2 ExpressionBuilder Module](SoftwareInfrastructure#expressionbuilder-module)
 
 [6 Building AltAnalyze Annotation Files](BuildingAnnotationFiles)
 
-- [Splicing Annotations and Protein Associations](BuildingAnnotationFiles#splicing-annotations-and-protein-associations)
-- [Building Ensembl-Exon Associations](BuildingAnnotationFiles#building-ensembl-exon-associations)
-- [Extracting UniProt Protein Domain Annotations Overview](BuildingAnnotationFiles#extracting-uniprot-protein-domain-annotations-overview)
-- [Extracting Ensembl Protein Domain Annotations Overview](BuildingAnnotationFiles#extracting-ensembl-protein-domain-annotations-overview)
-- [Extracting microRNA Binding Annotations Overview](BuildingAnnotationFiles#extracting-microrna-binding-annotations-overview)
-- [Inferring Protein-Exon Associations Overview](BuildingAnnotationFiles#inferring-protein-exon-associations-overview)
-- [Required Files for Manual Update](BuildingAnnotationFiles#required-files-for-manual-update)
+- [6.1 Splicing Annotations and Protein Associations](BuildingAnnotationFiles#splicing-annotations-and-protein-associations)
+- [6.2 Building Ensembl-Exon Associations](BuildingAnnotationFiles#building-ensembl-exon-associations)
+- [6.3 Extracting UniProt Protein Domain Annotations Overview](BuildingAnnotationFiles#extracting-uniprot-protein-domain-annotations-overview)
+- [6.4 Extracting Ensembl Protein Domain Annotations Overview](BuildingAnnotationFiles#extracting-ensembl-protein-domain-annotations-overview)
+- [6.5 Extracting microRNA Binding Annotations Overview](BuildingAnnotationFiles#extracting-microrna-binding-annotations-overview)
+- [6.6 Inferring Protein-Exon Associations Overview](BuildingAnnotationFiles#inferring-protein-exon-associations-overview)
+- [6.7 Required Files for Manual Update](BuildingAnnotationFiles#required-files-for-manual-update)
 
 [7 Evaluation of AltAnalyze Predictions](PredictionEvaluation)
 
