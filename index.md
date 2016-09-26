@@ -4,7 +4,7 @@
 
 [Contact Information](ContactUs)
 
-[Introduction](Introduction)
+[1. Introduction](Introduction)
 
 - [Program Description](Introduction#program-description)
 - [Updates](Introduction#updates)
@@ -14,7 +14,7 @@
 - [Pre-Processing, External Files and Applications](Introduction#pre-processing-external-files-and-applications)
 - [Help with AltAnalyze](Introduction#help-with-altanalyze)
 
-[Running AltAnalyze](RunningAltAnalyze)
+[2. Running AltAnalyze](RunningAltAnalyze)
 
 - [Where to Save Input Expression Files?](RunningAltAnalyze#where-to-save-input-expression-files)
 - [Running AltAnalyze from the Graphical User Interface](RunningAltAnalyze#running-altanalyze-from-the-graphical-user-interface)
@@ -24,7 +24,7 @@
 - [Additional à la carte Analyses](RunningAltAnalyze#additional-à-la-carte-analyses)
 - [AltAnalyze Results Viewer](RunningAltAnalyze#altanalyze-results-viewer)
 
-[Algorithms](Algorithms)
+[3. Algorithms](Algorithms)
 
 - [Default Methods](Algorithms#default-methods)
 - [Algorithm Descriptions](Algorithms#algorithm-descriptions)
@@ -34,16 +34,16 @@
 - [Protein/RNA Inference Analysis](Algorithms#proteinrna-inference-analysis)
 - [Gene Annotation Assignment](Algorithms#gene-annotation-assignment)
 
-[Using R with AltAnalyze](UsingR)
+[4. Using R with AltAnalyze](UsingR)
 
 - [Configuring R](UsingR#configuring-r)
 
-[Software Infrastructure](SoftwareInfrastructure)
+[5. Software Infrastructure](SoftwareInfrastructure)
 
 - [Overview](SoftwareInfrastructure#overview)
 - [ExpressionBuilder Module](SoftwareInfrastructure#expressionbuilder-module)
 
-[Building AltAnalyze Annotation Files](BuildingAnnotationFiles)
+[6. Building AltAnalyze Annotation Files](BuildingAnnotationFiles)
 
 - [Splicing Annotations and Protein Associations](BuildingAnnotationFiles#splicing-annotations-and-protein-associations)
 - [Building Ensembl-Exon Associations](BuildingAnnotationFiles#building-ensembl-exon-associations)
@@ -53,6 +53,6 @@
 - [Inferring Protein-Exon Associations Overview](BuildingAnnotationFiles#inferring-protein-exon-associations-overview)
 - [Required Files for Manual Update](BuildingAnnotationFiles#required-files-for-manual-update)
 
-[Evaluation of AltAnalyze Predictions](PredictionEvaluation)
+[7. Evaluation of AltAnalyze Predictions](PredictionEvaluation)
 
-[Analysis of AltAnalyze Results DomainGraph](ResultsAnalysis)
+[8. Analysis of AltAnalyze Results DomainGraph](ResultsAnalysis)
