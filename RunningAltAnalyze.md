@@ -6,9 +6,9 @@ For Affymetrix array analyses, if the user has already run normalization on thei
 
 If beginning with a tabular expression file, simply save this file to an accessible file location and create an appropriate output directory, prior to starting AltAnalyze. If using the command-line for analysis, you will need to create you groups and comps files prior to calling AltAnalyze as described (see [Groups and Comparisons](GroupsAndComps) and [Creating Groups and Comparisons](ManualGroupsCompsCreation)).
 
-# Beginning an AltAnalyze Run
+# Running AltAnalyze from the Graphical User Interface
 
-# Running AltAnalyze from Command-Line
+# Running AltAnalyze from the Command-Line
 
 # AltAnalyze Analysis Options
 
