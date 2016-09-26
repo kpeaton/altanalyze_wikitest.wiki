@@ -72,6 +72,16 @@ There are many options in AltAnalyze, which allow the user to customize their ou
     **Select summarization and filtering options:** Splicing analysis options for (Left) RNA-Seq or junction arrays and (Right) exon arrays (e.g., Exon 1.0 and gene 1.0).
     ***
 
+1. **Assigning groups to samples** – When analyzing a dataset for the first time, the user will need to establish which samples correspond to which groups. Type in the name of the group adjacent to each sample name from in your dataset ([Figure 2.6 Left](RunningAltAnalyze#figure-26)). When selecting batch-effect correction (**combat**), an additional menu similar to the group annotation will appear afterwards asking the user to enter the batch effect for each one. For **single-cell datasets** or other datasets where you wish to predict de novo groups, select the **Run de novo cluster prediction (ICGS) to discover groups** option to discover clustered sample groups for further analysis in AltAnalyze (see Step #11 below and [Algorithm Descriptions](Algorithms#algorithm-descriptions) for details.)
+
+    ### Figure 2.6
+    ![](groupComparisonGUI.png)
+
+    **Establish groups and comparisons:** (Left) Enter a name for each group for all samples. Optionally, select “Predict Groups from Unknown Sample Types” to predict groups. (Right) Enter all group comparisons for any possible pairwise group comparisons (in this case there is only one). These relationships can be created in advance in a spreadsheet program for command-line analysis in AltAnalyze or for large sample datasets. For more details see [Creating Groups and Comparisons](ManualGroupsCompsCreation).
+    ***
+
+1. **Establishing comparisons between groups** – Once sample-to-group relationships are added, the user can list which comparisons they wish to be performed ([Figure 2.6 Right](RunningAltAnalyze#figure-26)). For splicing and non-splicing arrays, folds and p-values will be calculated for each comparison for the gene expression summary file. For RNA-Seq read or splicing arrays, each comparison will be run in AltAnalyze to identify alternative exons. Thus, the more pairwise comparisons the longer the analysis. If the user designates to compare “all groups” and not designate a pairwise comparison, this window will not be displayed.
+
 # Running AltAnalyze from the Command-Line
 
 # AltAnalyze Analysis Options
