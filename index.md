@@ -1,4 +1,4 @@
-![](http://www.altanalyze.org/help_files/image003.gif)
+![](logo.gif)
 
 [About Us](AboutUs)
 
