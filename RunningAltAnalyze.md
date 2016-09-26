@@ -53,7 +53,8 @@ There are many options in AltAnalyze, which allow the user to customize their ou
 
     ![]()
 
-    ###Figure 2.4. **Select summarization and filtering options**: Users are presented with options for filtering RNA-Seq reads or probe sets for alternative exon analyses (DAGB and mean group expression) and options for how to derive gene expression values.
+    ###Figure 2.4.
+    **Select summarization and filtering options**: Users are presented with options for filtering RNA-Seq reads or probe sets for alternative exon analyses (DAGB and mean group expression) and options for how to derive gene expression values.
     ****
 
 # Running AltAnalyze from the Command-Line
