@@ -7,7 +7,7 @@ AltAnalyze is composed of a set of modules designed to (A) summarize, organize a
 ***
 ![](AltAnalyzeOverview.gif)
 
-**Figure 1.1. AltAnalyze Overview.** Simplified graphic illustration of the analysis steps and output files produced by AltAnalyze. All of these results can be easily browsed from using the **AltAnalyze Results Viewer**.
+**AltAnalyze Overview:** Simplified graphic illustration of the analysis steps and output files produced by AltAnalyze. All of these results can be easily browsed from using the **AltAnalyze Results Viewer**.
 ***
 Alternative exon analysis is currently compatible with the RNA-Seq unaligned and aligned exon and junction data, Affymetrix Exon 1.0 ST, Affymetrix Gene 1.0 ST, Affymetrix HJAY, HTA2.0, MJAY, hGLUE, HTA2.0 arrays and the custom exon-junction Affymetrix AltMouse A array, however, data from **other platforms** can be imported if supplied in BED format for over 50 species (see [Pre-Processing, External Files and Applications](Introduction#pre-processing-external-files-and-applications)). Analysis of these and conventional Affymetrix microarrays is supported for array normalization (**RMA**), batch effects removal (**combat**), calculation of array group statistics, dataset annotation and pathway over-representation analysis. For non-Affymetrix arrays, all these steps are supported with exception to array normalization.
 
