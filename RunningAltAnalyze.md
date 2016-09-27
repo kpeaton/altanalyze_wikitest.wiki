@@ -152,6 +152,14 @@ Many of the analysis tools present in AltAnalyze can be run independent of the a
     **Dimensionality Reduction Analysis:** This function can be used to either PCA, SVD or t-SNE dimensionality reduction, associated visualization and PC loading gene identification. (Left) Example parameter options are shown in a screenshot of this menu. (Right) T-SNE analysis ICGS derived cell clusters obtained from the single-cell RNA-Seq analysis of hematopoietic progenitors (Blood. 2016 Aug 25;128(8):e20-31).
     ***
 
+5. **Lineage Analysis** – This option allows the user to identify correlations to over 70 tissues and cell types for a group of biological sample. The input file must be tab-delimited and have expression values (log2 for microarray datasets) for each array (e.g., probeset) identifier. Visualization of these results is provided for Z scores calculated from the lineage correlation coefficients upon a comprehensive Lineage WikiPathways network and as a hierarchically clustered heat map. Additional options for alternative modes of sample classification and custom reference sets are described in [Additional à la carte Analyses](RunningAltAnalyze#additional-à-la-carte-analyses).
+
+    ### Figure 2.15
+    ![](lineageGUI.jpg)
+
+    **Lineage Profiler Analysis:** Lineage Profiler output for RNA-Seq cardiac differentiation time-points gene expression data. Visualization of correlation-based Z scores for (Top) a single differentiation time-point along a comprehensive lineage network and (Bottom) comparison of lineage associations for all samples examined after hierarchical clustering.
+    ***
+
 # Running AltAnalyze from the Command-Line
 
 # AltAnalyze Analysis Options
