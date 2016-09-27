@@ -160,6 +160,16 @@ Many of the analysis tools present in AltAnalyze can be run independent of the a
     **Lineage Profiler Analysis:** Lineage Profiler output for RNA-Seq cardiac differentiation time-points gene expression data. Visualization of correlation-based Z scores for (Top) a single differentiation time-point along a comprehensive lineage network and (Bottom) comparison of lineage associations for all samples examined after hierarchical clustering.
     ***
 
+6. **Network analysis** – This option (aka NetPerspective) allows users to build and view biological interaction networks built using input sets of genes, protein, metabolite identifiers along with data indicating the regulation of these genes. See [Additional à la carte Analyses](RunningAltAnalyze#additional-à-la-carte-analyses) for more details.
+
+7. **Venn Diagram visualization** – To identify the overlap between identifiers found in two or more files, users can select this menu options to obtain overlapping Venn Diagrams of the IDs overlapping in distinct files. Two methods are available for visualization of these diagrams: (A) Standard overlapping Venn’s and (B) ID membership weighted (see [Additional à la carte Analyses](RunningAltAnalyze#additional-à-la-carte-analyses) for more details).
+
+8. **Alternative Exon Visualization** – This method allows users to view either raw exon expression (e.g., RPKMs, probeset intensity) or gene-normalized normalized expression values (splicing-index) for all exon-regions for a given set of genes. Users must first select the AltResults folder from a given experiment. When more than two groups of samples are present in a given study, it is recommended that the user also perform the alternative exon anlaysis for all group comparisons (rather than pairwise) to simultaneously view all biological groups. When viewed in this context, distinct sample groups are displayed as different colored lines with error bars indicated by the standard error. Individually entered genes or files containing many genes can be displayed or saved to the users hard disk (exported to the folder **ExonPlots**). For more details, see [Additional à la carte Analyses](RunningAltAnalyze#additional-à-la-carte-analyses).
+
+9. **Identifier Translation** – This method can be used to translate from one gene, protein or metabolite ID system to another. Simply load a file of interest and select the input ID system and output ID system. A new file will be saved to the same directory in which the input file is in with the extension name of the output ID system.
+
+10. **Merge Files** – This function allows users to identify sets of IDs that overlap or that are distinct from each other from a set of distinct files. As many as four files can be selected, using the options **Union** or **Intersection**.
+
 # Running AltAnalyze from the Command-Line
 
 # AltAnalyze Analysis Options
