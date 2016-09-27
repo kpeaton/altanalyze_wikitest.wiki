@@ -126,6 +126,16 @@ Many of the analysis tools present in AltAnalyze can be run independent of the a
 **Additional analysis options:** Analyses that can be run on any properly formatted user data. This includes pathway over-representation, visualization, hierarchical clustering, principal component, lineage analysis, network visualization, alternative exon graphs, Venn diagrams, identifier translation and file merging options.
 ***
 
+1. **Pathway Enrichment** – Performs GO-Elite analysis as described in the previous section on any existing directory of input and denominator identifiers. This method runs GO-Elite independent of other AltAnalyze functions. In addition to saving lists of enriched biological categories, this tool produced hierarchically clustered heatmaps of enriched terms between input ID lists along with network graphs displaying interactions between genes and enriched pathways, ontology terms or gene sets. When the pathway visualization option is also selected, all enriched WikiPathways will also be exported as colored PDF and PNG images. If selecting already produced GO-Elite inputs produced by AltAnalyze, see the folder **GO-Elite/input** in the AltAnalyze results folder.
+
+2. **Pathway Visualization** – Using the same GO-Elite input files, the user can select any current WikiPathway and visualize log2 fold changes on the selected pathway through the AltAnalyze user interface. The input file must have three columns (ID, SystemCode, FoldChange). Images will be saved as PNG and PDF files to the same directory as the input file ([Figure 2.12](RunningAltAnalyze#figure-212)). When running from source-code, ensure that the python packages **lxml** and **requests** are installed (see [Installation](Introduction#installation)).
+
+    ### Figure 2.12
+    ![](WikiPathwaysGUI.jpg)
+
+    **Visualize WikiPathways in AltAnalyze:** Users can select pathways to visualize their GO-Elite input files upon for any WikiPathway. (Left) The selection window opened from the Additional Analyses menu and (Right) an example visualized pathway is shown. Default red = positive values, blue = negative values.
+    ***
+
 # Running AltAnalyze from the Command-Line
 
 # AltAnalyze Analysis Options
