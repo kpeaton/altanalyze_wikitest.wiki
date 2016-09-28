@@ -1,10 +1,10 @@
 # References
 
-1. <a name="1"></a>Cline MS, et al. (2007) Integration of biological networks and gene expression data using Cytoscape. Nat Protoc 2(10):2366-2382.
+1. <a name="Cline2007"></a>Cline MS, et al. (2007) Integration of biological networks and gene expression data using Cytoscape. Nat Protoc 2(10):2366-2382.
 
-2. <a name="2"></a>Hubbard TJ, et al. (2007) Ensembl 2007. Nucleic Acids Res 35(Database issue):D610-617.
+2. <a name="Hubbard2007"></a>Hubbard TJ, et al. (2007) Ensembl 2007. Nucleic Acids Res 35(Database issue):D610-617.
 
-3. <a name="3"></a>Karolchik D, et al. (2008) The UCSC Genome Browser Database: 2008 update. Nucleic Acids Res 36(Database issue):D773-779.
+3. <a name="Karolchik2008"></a>Karolchik D, et al. (2008) The UCSC Genome Browser Database: 2008 update. Nucleic Acids Res 36(Database issue):D773-779.
 
 4. <a name="4"></a>Salomonis N, et al. (2007) GenMAPP 2: new features and resources for pathway analysis. BMC Bioinformatics 8:217.
 
