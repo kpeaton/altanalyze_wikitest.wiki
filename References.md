@@ -20,7 +20,7 @@
 
 <a name="10"></a>10. Wheeler R (2002) A method of consolidating and combining EST and mRNA alignments to a genome to enumerate supported splice variants Algorithms in Bioinformatics: Second International Workshop, Springer Berlin / Heidelberg Volume 2452/2002:201–209.
 
-<a name="11"></a>11. Sugnet CW, et al. (2006) Unusual intron conservation near tissue-regulated exons found by splicing microarrays. PLoS Comput Biol 2(1):e4.
+11. <a name="11"></a>Sugnet CW, et al. (2006) Unusual intron conservation near tissue-regulated exons found by splicing microarrays. PLoS Comput Biol 2(1):e4.
 
 <a name="12"></a>12. Boutz PL, et al. (2007) A post-transcriptional regulatory switch in polypyrimidine tract-binding proteins reprograms alternative splicing in developing neurons. Genes Dev 21(13):1636-1652.
 
