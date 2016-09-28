@@ -191,13 +191,13 @@ In addition to using the default AltAnalyze graphical user interface (GUI), AltA
 For detailed examples, flag descriptions, default values and associated information, see [Running AltAnalyze from Command Line Interface](CommandLineMode).
 
 ## Downloading and installing a species-specific database (mouse)
-```python
+```
 python AltAnalyze.py --species Mm --update Official --version EnsMart62
   --additional all
 ```
 
 ## Analyzing CEL files – Affymetrix 3’ array using default options and GO-Elite
-```python
+```
 python AltAnalyze.py --species Mm --arraytype "3'array" --celdir "C:/CELFiles"
   --groupdir "C:/CELFiles/groups.CancerCompendium.txt"
   --compdir "C:/CELFiles/comps.CancerCompendium.txt"
@@ -293,7 +293,7 @@ No default value for these variables is given and must be supplied by the user i
 
 `--csvdir`: long variable name “input_annotation_file”. No default value for this variable. Required when analyzing *some* expression files or CEL file types. This variable corresponds to the location of the Affymetrix CSV annotation file for the analyzed array. If you are analyzing an exon, gene, junction, AltMouse or 3’arrays, AltAnalyze has default internet locations for which to download these files automatically, otherwise, you must download the compressed CSV file from the Affymetrix website (support), decompress it (e.g., WinZip) and reference it’s location on your hard-drive using this flag. If you are unsure whether AltAnalyze can automatically download this file, you can try to exclude this variable and see if annotations are included in your gene expression results file.
 
-`--annotatedir`: long variable name “external_annotation_dir”. No default value for this variable. Required when annotating a list regulated probe sets produced outside of AltAnalyze. This variable corresponds to the location of the directory containing one or more probe set files. These files can be in the standard JETTA export format, or otherwise need to have probe set IDs in the first column. Optionally, these files can have an associated fold change and p-value (2nd and 3rd columns), which will be reported in the results file.
+`--annotatedir`: long variable name “external_annotation_dir”. No default value for this variable. Required when annotating a list regulated probe sets produced outside of AltAnalyze. This variable corresponds to the location of the directory containing one or more probe set files. These files can be in the standard JETTA export format, or otherwise need to have probe set IDs in the first column. Optionally, these files can have an associated fold change and p-value (2<sup>nd</sup> and 3rd columns), which will be reported in the results file.
 
 `--groupdir`: long variable name “groups_file”. No default value for this variable. Location of an existing group file to be copied to the directory in which the expression file is located or will be saved to.
 
