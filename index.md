@@ -22,7 +22,6 @@
 - [2.4 AltAnalyze Analysis Options](RunningAltAnalyze#altanalyze-analysis-options)
 - [2.5 Overview of Analysis Results](RunningAltAnalyze#overview-of-analysis-results)
 - [2.6 Additional à la carte Analyses](RunningAltAnalyze#additional-à-la-carte-analyses)
-- [2.7 AltAnalyze Results Viewer](RunningAltAnalyze#altanalyze-results-viewer)
 
 [3 Algorithms](Algorithms)
 
