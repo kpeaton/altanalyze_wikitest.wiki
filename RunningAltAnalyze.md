@@ -197,7 +197,9 @@ python AltAnalyze.py --species Mm --update Official --version EnsMart62 --additi
 
 ## Analyzing CEL files – Affymetrix 3’ array using default options and GO-Elite
 ```
-python AltAnalyze.py --species Mm --arraytype "3'array" --celdir "C:/CELFiles" --groupdir "C:/CELFiles/groups.CancerCompendium.txt" --compdir "C:/CELFiles/comps.CancerCompendium.txt" --output "C:/CELFiles" --expname "CancerCompendium" --runGOElite yes --returnPathways all
+python AltAnalyze.py --species Mm --arraytype "3'array" --celdir "C:/CELFiles"  
+  --groupdir "C:/CELFiles/groups.CancerCompendium.txt" --compdir "C:/CELFiles/comps.CancerCompendium.txt"  
+  --output "C:/CELFiles" --expname "CancerCompendium" --runGOElite yes --returnPathways all
 ```
 
 ## Analyzing RNA-Seq (RNASeq) data – BED files using default options
