@@ -11,6 +11,7 @@ pages:
 - About Us: 'AboutUs.md'
 - Contact Information: 'ContactUs.md'
 - Introduction: 'Introduction.md'
+    - Program Description: 'Introduction.md#program-description'
 - Running AltAnalyze: 'RunningAltAnalyze.md'
 - Algorithms: 'Algorithms.md'
 - Using R with AltAnalyze: 'UsingR.md'
