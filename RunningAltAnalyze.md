@@ -527,9 +527,7 @@ AltAnalyze will produce three sets of results:
 
 1. Gene expression (GE)
 
-
 2. Alternative exon
-
 
 3. Diagnostic and exploratory visualization
 
