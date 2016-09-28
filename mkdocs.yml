@@ -18,6 +18,7 @@ pages:
 - Building AltAnalyze Annotation Files: 'BuildingAnnotationFiles.md'
 - Evaluation of AltAnalyze Predictions: 'PredictionEvaluation.md'
 - Analysis of AltAnalyze Results DomainGraph: 'ResultsAnalysis.md'
+- References: 'References.md'
 - Wiki Pages:
     - 'APT.md'
     - 'ASAnnotations.md'
