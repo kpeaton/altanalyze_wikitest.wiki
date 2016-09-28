@@ -10,7 +10,7 @@ pages:
 - Home: 'index.md'
 - About Us: 'AboutUs.md'
 - Contact Information: 'ContactUs.md'
-- Introduction: 'Introduction.md'
+- Introduction:
     - Program Description: 'Introduction.md#program-description'
 - Running AltAnalyze: 'RunningAltAnalyze.md'
 - Algorithms: 'Algorithms.md'
