@@ -1,6 +1,6 @@
 # References
 
-<a name="1"></a>1. Cline MS, et al. (2007) Integration of biological networks and gene expression data using Cytoscape. Nat Protoc 2(10):2366-2382.
+<a name="1"></a>1. Cline MS, et al. (2007) [Integration](References#11) of biological networks and gene expression data using Cytoscape. Nat Protoc 2(10):2366-2382.
 
 <a name="2"></a>2. Hubbard TJ, et al. (2007) Ensembl 2007. Nucleic Acids Res 35(Database issue):D610-617.
 
