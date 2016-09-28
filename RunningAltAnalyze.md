@@ -313,7 +313,7 @@ AltAnalyze can optionally subject differentially or alternatively expressed gene
 
 `--elitepermut`: long variable name “goelite_permutations”, default value for this variable: **2000**. Number of permutation used by GO-Elite to calculate an over-representation p-value.
 
-`--method`: long variable name “filter_method”, default value for this variable: **z-score**. Sorting method used by GO-Elite to compare and select the top score of related GO terms. Alternative values: **“gene number” combined**
+`--method`: long variable name “filter_method”, default value for this variable: **z-score**. Sorting method used by GO-Elite to compare and select the top score of related GO terms. Alternative values: **“gene number”**, **combined**.
 
 `--zscore`: long variable name “z_threshold”, default value for this variable: **1.96**. Z-score threshold used following over-representation analysis (ORA) for reported top scoring GO terms and pathways.
 
@@ -522,5 +522,116 @@ The options presented in this menu ([Figure 2.5](RunningAltAnalyze#figure-25)) i
 14. **Type of group comparison to perform** –This option indicates whether to only perform pairwise alternative exon analyses (between two groups) or to analyze all groups, without specifying specific comparisons.
 
 # Overview of Analysis Results
+
+AltAnalyze will produce three sets of results:
+
+1. Gene expression (GE)
+
+2. Alternative exon
+
+3. Diagnostic and exploratory visualization
+
+These files are all saved to the user-defined output directory and can be explored through the use of a spreadsheet data viewer, such as Microsoft Excel or OpenOffice, and a PDF viewer.  Issues reading these spreadsheets may occur on non-US Windows configurations that (e.g., improper processing of numbers of with decimals). Additional information on the statistical methods used and source of annotations can be found in [Algorithms](Algorithms).
+
+## Gene Expression Summary Data
+
+There are five primary GE summary result files produced by AltAnalyze. These files contain raw data, summary statistics and/or comprehensive annotations:
+
+1. DATASET file – Gene annotations, comparison and ANOVA statistics, raw expression values and counts (saved to **ExpressionOutput**).
+
+2. GenMAPP file – Comparison statistics (saved to **ExpressionOutput**).
+
+3. Summary statistics file – Overview statistics for protein and non-coding genes, up- and down-regulated counts and microRNA binding site statistics (saved to **ExpressionOutput**).
+
+4. Clustering input file – Contains all differentially expressed genes based on user comparisons (saved to **ExpressionOutput/Clustering**).
+
+5. GO-Elite input files – Lists of differentially expressed genes as input for pathway over-representation (saved to the folder **GO-Elite**).
+
+The first file is a complete dataset summary file with the prefix “**DATASET**-” followed by the user-defined dataset name containing all array expression values (gene-level for RNA-Seq and tiling-arrays), calculated group statistics (mean expression, folds, raw and adjusted t-test and f-test p-values) and gene annotations (e.g., gene symbol, description, Gene Ontology, pathway and some custom groups, genomic location, protein coding potential, miRNA binding sites). For microRNA arrays, other annotations from the Affymetrix annotation CSV will replace these (user supplied). For RNA-Seq and tiling arrays, the gene expression values are derived from either RNA-Seq reads or probe sets most informative for transcription (known exons or constitutive) (see “Select expression analysis parameters”, in Section 2.3 (LINK?)). **For RNA-Seq, if only junctions are present, then constitutive junctions or known junctions will be used, however, if exon reads are present, these will be used over junction reads.** Constitutive features are determined by finding discrete exon regions that are common to the most mRNA transcripts (Ensembl and UCSC) for all transcripts used in the AltAnalyze database build (see [Building AltAnalyze Annotation Files](BuildingAnnotationFiles)). For junction arrays (hGlue, HJAY, HTA2.0 and MJAY), both constitutive exon aligning probe sets and constitutive junction aligning junction probe sets (most common junctions in mRNAs) are used, whereas for RNA-Seq, constitutive exons are used. When one or more gene expression reporting probe sets have DABG p-values with at least one biological group with a mean value below the user defined threshold, these probe sets will be used to calculate gene expression, otherwise, all gene expression reporting probe sets will be used.
+
+            The second file, with the prefix “GenMAPP-”, contains a subset of columns from the dataset summary file for import into GenMAPP (4) or PathVisio (5) (http://www.pathvisio.org/PathVisio2). This file has the prefix “GenMAPP” and excludes all gene annotations and individual sample expression values. This text file can be imported into these programs to create criterion and color the associated results on pathways (see tutorials here: http://code.google.com/p/altanalyze/wiki/PathwayAnalysis).
+
+            The third file, with the prefix “SUMMARY-”, contains overview statistics for that dataset. These results are divided in to Ensembl protein coding and non-coding genes. Counts for up- and down-regulated genes are provided separately. Genes called “expressed” are most relevant for RNA-Seq analyses, where raw counts incremented by 1 for fold calculation purposes (gene-level). A microRNA count is provided for a single miRNA (miR-1 by default). To change this, users must manually edit the file ExpressionBuilder.py (exportGeneRegulationSummary function).
+
+            The fourth file, with the prefix “SampleLogFolds-“, provides all log2 fold changes relative to the mean expression of all samples in the dataset for all “regulated” genes. Genes included in this file are those that have greater than 2 fold (up or down) change in gene expression and comparison statistic p < 0.05 for any user indicated comparison. To change these defaults, the user must currently select “run immediately” for the GO-Elite analysis option and change the associated defaults. This file will be used for (A) hierarchical clustering and (B) principal component analysis, when these options are selected.
+
+            The fifth file type, saved to the folder “GO-Elite/input” are differentially or alternative expressed genes and summary statistics for all comparisons. These files are primarily used as input for performing ontology, pathway or gene-set enrichment analysis using the GO-Elite option. This analysis can be run along with the default AltAnalyze workflows, immediately afterwards, or independently using the Additional Analyses menu (Pathway Enrichment option). These lists can also be used for Pathway Visualization also from the Additional Analyses menu. These files contain all differentially expressed genes (prefix GE.), alternative regulated (prefix AS.), as well as up and downregulated genes (suffix –upregulated or –downregulated). The IDs listed will be either the primary microarray identifier or an Ensembl gene ID, based on the platform analyzed. Also included are the log2-fold changes and p-values associated with the indicated comparisons. These files may also be of use in external analysis programs.
+
+                                                                                                                                                                         
+
+Alternative Exon Summary Data
+
+            These results are produced from all features (RNA-Seq reads or probe sets) that may suggest alternative splicing, alterative promoter regulation, or any other variation relative to the gene expression for that gene (derived from comparisons file). When the user chooses to either analyze all groups rather than just pairwise comparisons or both, the same output files will be produced but report MiDAS p-values comparing all conditions and the maximum possible splicing index fold between all conditions (Section 3.2). Each set of results corresponds to a single pairwise comparison (e.g., cancer vs. normal) and will be named with the group names you assigned. Four sets of results files are produced in the end:
+
+6)    RNA-Seq or probe set-level – Feature-level statistics, exon annotations, AS/APS annotations, and functional predictions (protein, domain and miRNA binding site).
+
+7)    Gene-level – Gene-level summary of data in feature-level file.
+
+8)    Domain-level – Over-representation analysis of gene-level domain changes due alternative exon regulation.
+
+9)    miRNA binding sites – Over-representation analysis of gene-level, predicted miRNA binding sites present in alternatively regulation exons.
+
+10) DomainGraph input file – Direct or inferred Affymetrix Exon 1.0 ST probe set IDs and summary statistics (see file #4) for analysis in DomainGraph. For non-exon arrays (e.g., RNA-Seq, Affymetrix junction or gene arrays), corresponding regulated exons are translated to the overlapping exon ID (see Section 8).
+
+11) All processed splicing scores – Feature-level statistics (see file #4) above for all analyzed features (not just significant). This is in the same format as the DomainGraph export file (see file #7).
+
+12) All feature-normalized intensities– (optional) Feature-level normalized intensities (see file #4) used to calculate splicing-index statistics or FIRMA fold changes for each sample. To obtain this file “Export all normalized intensities” option.
+
+13) Summary statistics file – Global statistics, reporting the number of genes alternatively regulated, number differentially expressed and summary protein association information (e.g., mean regulated protein length).
+
+ 
+
+Each file is a tab delimited text file that can be opened, sorted and filtered in a spreadsheet program.  These files are saved to the user-defined output directory under “AltResults/AlternativeOutput”, all with the same prefix (pairwise group comparisons). AltAnalyze will analyze all pairwise comparisons in succession and combine the feature-level and gene-level results into two additional separate files (named based on the splicing algorithm chosen).
+
+ 
+
+Feature- and Gene-Level Alternative Exon Result Files
+
+The feature-level file contains alternative exon data for either one probe set (exon-array), exon/junction IDs or reciprocal junctions (RNA-Seq and junction arrays). More information on these fields can be found at http://code.google.com/p/altanalyze/wiki/ProteinDirectionIndicator. In general, these file include:
+
+    Gene and feature annotations (e.g., description, symbol, exon/junction or probe set ID, feature exon ID, transcript clusters, links to Ensembl/UCSC exons, ordered exon-region IDs).
+    Mean feature expression values for the regulated feature(s).
+    Gene expression changes and baseline expression.
+    Statistical results (e.g., splicing-index score, deviation value, normalized intensity p-value, adjusted normalized intensity p-value, MiDAS p-values, raw feature p-value).
+    Alternative exon annotations (e.g., splicing-events, alternative promoters, alternative annotation confidence score).
+    Protein- and microRNA-level associations (e.g., associated IDs, sequence, pattern of regulation, regulated domains/microRNA binding sites).
+    Genomic coordinates of the regulated exon or pairs of reciprocal junctions regulated.
+
+The gene-level file contains a summary of the data at the gene level, with each row representing a unique gene.  This file also includes:
+
+·      Gene Ontology and pathway information for each gene obtained from Ensembl.
+
+ 
+
+Protein Domain/Motif and miRNA Binding Site Over Representation Files
+
+Over-representation analyses, (files 3 and 4) have the same structure:
+
+    Column A is the name of the miR-BS or protein domain (e.g., sequence motif).
+    Column B is the number of unique genes associated with alternatively regulated features for that sequence motif (aka Changed).
+    Column C is the number of genes analyzed for over-representation that correspond to that sequence motif (aka Measured).
+    Column D is the percentage Changed (Changed/Measured).
+    Column E is the over-representation z-score (see Section 3 – Algorithms) for all unique genes aligning to the sequence motif that are alternatively regulated. A value of 1.96 is approximate to a p-value of 0.05 assuming a normal distribution.
+    Column F is the Fisher Exact test p-value to assess the likelihood of this observation occurring by chance.
+    Column G is the Benjamini-Hochberg adjusted p-value of F, to take into account multiple hypothesis correction.
+    Column H contains all gene symbols for all unique genes changed.
+
+ 
+
+Comparison Evidence File
+
+A common question for biologists analyzing alternative exon profiles is which events are most likely true versus false positive predictions. RNA-Seq and junction microarrays allow for independent detection of alternative splicing events using only exon-junctions or only detected exons. The comparison evidence file examines results from the reciprocal junction analysis (ASPIRE or Linear Regression) and the single feature (exon or junction) analysis (splicing-index), to determine which events are predicted by both analyses or only be one. Those splicing-events predicted by both represented independently verified events that are most likely to represent valid known or novel alternative splicing events in the dataset. This file includes:
+
+    Gene, exon and junction annotations (e.g., description, symbol, junction or probe set ID, feature exon ID, links to Ensembl/UCSC exons, ordered exon-region IDs).
+    Statistical results (e.g., splicing-index score, deviation value, normalized intensity p-value, adjusted normalized intensity p-value, MiDAS p-values, raw feature p-value).
+    Alternative exon annotations (e.g., splicing-events, alternative promoters, alternative annotation confidence score).
+    Protein- and microRNA-level associations (e.g., associated IDs, sequence, pattern of regulation, regulated domains/microRNA binding sites).
+    Algorithm from which the event was predicted (e.g., ASPIRE, splicing-index).
+
+ 
+
+Diagnostic and Exploratory Visualization Results
+
+In addition to the results files listed in the previous sections, various image plots are produced by AltAnalyze to assess quality control (QC), cluster gene or sample profiles (clustering) and identify associated cell types represented in each sample (Lineage Profiler). All plots are saved to the folder DataPlots in the user-defined output directory. Unlike the other AltAnalyze methods, these analyses require the installation of non-default Python packages if running directly from the Python source-code (see Section 1.5). However, these dependencies are already included in the OS specific binary distributions.
 
 # Additional à la carte Analyses   (Accessory Functions)
