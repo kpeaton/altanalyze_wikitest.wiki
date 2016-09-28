@@ -526,9 +526,9 @@ The options presented in this menu ([Figure 2.5](RunningAltAnalyze#figure-25)) i
 AltAnalyze will produce three sets of results:
 
 1. Gene expression (GE)
-<br>
+<br><br>
 2. Alternative exon
-<br>
+<br><br>
 3. Diagnostic and exploratory visualization
 
 These files are all saved to the user-defined output directory and can be explored through the use of a spreadsheet data viewer, such as Microsoft Excel or OpenOffice, and a PDF viewer.  Issues reading these spreadsheets may occur on non-US Windows configurations that (e.g., improper processing of numbers of with decimals). Additional information on the statistical methods used and source of annotations can be found in [Algorithms](Algorithms).
