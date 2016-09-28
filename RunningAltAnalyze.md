@@ -191,7 +191,9 @@ In addition to using the default AltAnalyze graphical user interface (GUI), AltA
 For detailed examples, flag descriptions, default values and associated information, see [Running AltAnalyze from Command Line Interface](CommandLineMode).
 
 ## Downloading and installing a species-specific database (mouse)
-    python AltAnalyze.py --species Mm --update Official --version EnsMart62 --additional all
+```
+python AltAnalyze.py --species Mm --update Official --version EnsMart62 --additional all
+```
 
 ## Analyzing CEL files – Affymetrix 3’ array using default options and GO-Elite
     python AltAnalyze.py --species Mm --arraytype "3'array" --celdir "C:/CELFiles" --groupdir "C:/CELFiles/groups.CancerCompendium.txt" --compdir "C:/CELFiles/comps.CancerCompendium.txt" --output "C:/CELFiles" --expname "CancerCompendium" --runGOElite yes --returnPathways all
