@@ -56,3 +56,5 @@
 [7 Evaluation of AltAnalyze Predictions](PredictionEvaluation)
 
 [8 Analysis of AltAnalyze Results DomainGraph](ResultsAnalysis)
+
+[References](References)
