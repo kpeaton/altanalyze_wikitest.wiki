@@ -599,31 +599,49 @@ The gene-level file contains a summary of the data at the gene level, with each 
 
 Over-representation analyses, (files 3 and 4) have the same structure:
 
-    Column A is the name of the miR-BS or protein domain (e.g., sequence motif).
-    Column B is the number of unique genes associated with alternatively regulated features for that sequence motif (aka Changed).
-    Column C is the number of genes analyzed for over-representation that correspond to that sequence motif (aka Measured).
-    Column D is the percentage Changed (Changed/Measured).
-    Column E is the over-representation z-score (see Section 3 – Algorithms) for all unique genes aligning to the sequence motif that are alternatively regulated. A value of 1.96 is approximate to a p-value of 0.05 assuming a normal distribution.
-    Column F is the Fisher Exact test p-value to assess the likelihood of this observation occurring by chance.
-    Column G is the Benjamini-Hochberg adjusted p-value of F, to take into account multiple hypothesis correction.
-    Column H contains all gene symbols for all unique genes changed.
-
- 
+- Column A is the name of the miR-BS or protein domain (e.g., sequence motif).
+- Column B is the number of unique genes associated with alternatively regulated features for that sequence motif (aka Changed).
+- Column C is the number of genes analyzed for over-representation that correspond to that sequence motif (aka Measured).
+- Column D is the percentage Changed (Changed/Measured).
+- Column E is the over-representation z-score (see [Algorithms](Algorithms)) for all unique genes aligning to the sequence motif that are alternatively regulated. A value of 1.96 is approximate to a p-value of 0.05 assuming a normal distribution.
+- Column F is the Fisher Exact test p-value to assess the likelihood of this observation occurring by chance.
+- Column G is the Benjamini-Hochberg adjusted p-value of F, to take into account multiple hypothesis correction.
+- Column H contains all gene symbols for all unique genes changed.
 
 ### Comparison Evidence File
 
 A common question for biologists analyzing alternative exon profiles is which events are most likely true versus false positive predictions. RNA-Seq and junction microarrays allow for independent detection of alternative splicing events using only exon-junctions or only detected exons. The comparison evidence file examines results from the reciprocal junction analysis (ASPIRE or Linear Regression) and the single feature (exon or junction) analysis (splicing-index), to determine which events are predicted by both analyses or only be one. Those splicing-events predicted by both represented independently verified events that are most likely to represent valid known or novel alternative splicing events in the dataset. This file includes:
 
-    Gene, exon and junction annotations (e.g., description, symbol, junction or probe set ID, feature exon ID, links to Ensembl/UCSC exons, ordered exon-region IDs).
-    Statistical results (e.g., splicing-index score, deviation value, normalized intensity p-value, adjusted normalized intensity p-value, MiDAS p-values, raw feature p-value).
-    Alternative exon annotations (e.g., splicing-events, alternative promoters, alternative annotation confidence score).
-    Protein- and microRNA-level associations (e.g., associated IDs, sequence, pattern of regulation, regulated domains/microRNA binding sites).
-    Algorithm from which the event was predicted (e.g., ASPIRE, splicing-index).
-
- 
+- Gene, exon and junction annotations (e.g., description, symbol, junction or probe set ID, feature exon ID, links to Ensembl/UCSC exons, ordered exon-region IDs).
+- Statistical results (e.g., splicing-index score, deviation value, normalized intensity p-value, adjusted normalized intensity p-value, MiDAS p-values, raw feature p-value).
+- Alternative exon annotations (e.g., splicing-events, alternative promoters, alternative annotation confidence score).
+- Protein- and microRNA-level associations (e.g., associated IDs, sequence, pattern of regulation, regulated domains/microRNA binding sites).
+- Algorithm from which the event was predicted (e.g., ASPIRE, splicing-index).
 
 ## Diagnostic and Exploratory Visualization Results
 
-In addition to the results files listed in the previous sections, various image plots are produced by AltAnalyze to assess quality control (QC), cluster gene or sample profiles (clustering) and identify associated cell types represented in each sample (Lineage Profiler). All plots are saved to the folder DataPlots in the user-defined output directory. Unlike the other AltAnalyze methods, these analyses require the installation of non-default Python packages if running directly from the Python source-code (see Section 1.5). However, these dependencies are already included in the OS specific binary distributions.
+In addition to the results files listed in the previous sections, various image plots are produced by AltAnalyze to assess quality control (QC), cluster gene or sample profiles (clustering) and identify associated cell types represented in each sample (Lineage Profiler). All plots are saved to the folder **DataPlots** in the user-defined output directory. Unlike the other AltAnalyze methods, these analyses require the installation of non-default Python packages if running directly from the Python source-code (see [Installation](Introduction#installation)). However, these dependencies are already included in the OS specific binary distributions.
 
-# Additional à la carte Analyses   (Accessory Functions)
+### Basic Quality Control
+
+Multiple basic quality control plots are produced by AltAnalyze to evaluate sample quality and overall technical similarity to other samples in the dataset.  Different QC metrics are applied based on whether the input data is from: (A) AltAnalyze normalized Affymetrix files, (B) RNA-Seq data or (C) pre-processed expression files.
+
+If data from (A) applies, three output QC files will be generated: 1) distribution of normalized log2 probeset intensity values, 2) mean raw signal intensities of each array and 3) mean absolute deviation (MAD) of the RMA residuals for each array ([Figure 2.16 A-C](RunningAltAnalyze#figure-216)). The source data for all of these three QC metrics are derived from the Affymetrix Power Tools (see [Pre-Processing, External Files and Applications](Introduction#pre-processing-external-files-and-applications)) RMA analysis built into AltAnalyze<sup>[\[Lockstone2011\]](References#Lockstone2011)</sup>.
+
+If data from (B) applies, three groups of QC files will be generated: 1) distribution of log2 read-counts (exon and junction), 2) feature-level box-plots for the distribution of exon, junction and intron read-counts and 3) total number of reads for each sample, broken down by exon, junction and intron aligning ([Figure 2.16 D-F](RunningAltAnalyze#figure-216)). This source data for these plots is obtained from the file with the prefix counts in the folder **ExpressionInput**, which includes where each feature aligns to and the total number of associated read counts.
+
+Data from (C) consist only of the distribution of log2 values in the input file.
+
+### Figure 2.16
+![](images/QCPlots.jpg)
+
+**Basic QC Plots:** Example AltAnalyze QC plots produced for normalized Affymetrix array (A-C) and RNA-Seq data (D-F). Only summarized junction count data is shown in E.
+***
+
+### Expression Clustering
+
+Two main expression clustering methods are currently output by AltAnalyze, hierarchical clustering and principal component analysis (PCA).  Hierarchical clustering is used to identify overall patterns of gene expression shared by groups of genes and samples whereas PCA is used to visualize similarities between samples within and between groups in 2D dimension space. Hence, both methods can be used to evaluate the quality of the data as well as explore sample or gene relationships.
+
+### Lineage Profiler Analysis
+
+# Additional à la carte Analyses
