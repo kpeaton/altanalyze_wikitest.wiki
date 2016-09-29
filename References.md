@@ -25,3 +25,5 @@
 12. <a name="Boutz2007"></a>Boutz PL, et al. (2007) A post-transcriptional regulatory switch in polypyrimidine tract-binding proteins reprograms alternative splicing in developing neurons. Genes Dev 21(13):1636-1652.
 
 13. <a name="Xing2008"></a>Xing Y, et al. (2008) MADS: a new and improved method for analysis of differential alternative splicing by exon-tiling microarrays. Rna 14(8):1470-1479.
+
+14. <a name="Lockstone2011"></a>Lockstone HE, (2011) [Exon array data analysis using Affymetrix power tools and R statistical software.](http://bib.oxfordjournals.org/content/12/6/634) Brief Bioinform 12(6):634-644.
