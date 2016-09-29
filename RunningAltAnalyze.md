@@ -669,3 +669,42 @@ The hierarchically clustered heatmap output (2) is based on file (B). An example
 To further understand which cell fate decisions or lineage pathways are regulated in particular biological conditions, visualization along a comprehensive lineage network is provided (3) derived from file (C). An example of this output is shown in [Figure 2.19 A](RunningAltAnalyze#figure-219). The lineage network is a community-curated network posted at [WikiPathways](http://wikipathways.org/index.php/Pathway:WP2062). This network is visualized using the WikiPathways API (`Wikipathways_webservice.py > viewLineageProfilerResults()`). When running AltAnalyze from source-code, this function requires installation of the lxml library.
 
 # Additional à la carte Analyses
+
+In addition to the streamlined AltAnalyze pipeline analyses, a number of individual useful functions can be run independently of these workflows. These include:
+
+1. Pathway Enrichment
+2. Pathway Visualization
+3. Hierarchical Clustering
+4. Principal Component Analysis
+5. Lineage Analysis and Sample Classification
+6. Network Analysis and Visualization
+7. Biological Identifier Translation
+8. Alternative Exon Visualization
+9. Venn Diagram Analysis
+10. File Merging Functionality
+
+These functions provide a wide array of solutions for genomics analysis that are easily accessible to bioinformaticians and experimental biologists alike. These functions can be accessed through the Additional Analyses menu after selecting a species and platform type in the main menu. Alternatively, the functions can be run from the command-line for batch customized analytical and batch pipelines (see Section 2.4 (LINK?)).
+
+## Pathway Analysis and Visualization
+
+Pathway enrichment and visualization methods are identical to those provided in the independent analysis package GO-Elite. Enrichment analysis is available using a multiple algorithms, user defined thresholds and can be run on over a dozen distinct biological gene and metabolite categories. This tool provides an optimized list of enriched biological categories (e.g., Ontology term pruning) for description of input ID lists. In addition to tabular result files, hierarchically clustered heatmaps are displayed showing enrichment of terms between distinct conditions analyzed as well as networks of enriched terms with corresponding regulated genes. For more details see [http://genmapp.org/go_elite/help_main.htm](http://genmapp.org/go_elite/help_main.htm).
+
+## Hierarchical Clustering and Visualization
+
+AltAnalyze can perform hierarchical clustering using default options (see [Expression Clustering](RunningAltAnalyze#expression-clustering)) or using customized options. These include the ability to change visualization modes (e.g., colors, contrast), clustering algorithm (e.g., cosine, uclidean, hopach), row normalization, matrix transposition and biological group coloring. In addition, several advanced options are available including the ability to cluster and visualize genes associated with certain GO-Elite pathways, ontologies or gene-sets and obtaining clusters of genes most correlated with a single candidate. These advanced options allow any users to easily and quickly obtain highly specialized expression views using a large selection set of biological categories, visualization options and advanced clustering algorithms from a single interface ([Figure 2.20 A](RunningAltAnalyze#figure-220)). More details on these options and parameters are described in [Hierarchical Clustering Heatmaps](Heatmaps).
+
+### Figure 2.20
+![](images/advancedClusteringOptions.gif)
+
+**Advanced Clustering Options:** Additional Analysis menu options available for hierarchical clustering of genes belonging to particular biological class (A) and PCA of samples in three dimensions (B), is shown. (A) Genes corresponding to the WikiPathway Apoptosis is displayed using the red-black-green color pallet and samples colored by biological category in the top color bar. (B) 3D PCA of Drop-Seq single-cell RNA-Seq for ICGS delineated genes with display of sample labels turned off. Cells are colored not by groups but by their relative expression for 5 ICGS reported guide-genes.
+***
+
+## Principal Component Analysis (PCA)
+
+In addition to the default pipeline output of two-dimension PCA plots (first two components – see Section 2.5 (LINK?)), PCA can be run on its own using multiple customized options. These include optionally displaying sample labels and viewing a PCA plot interactively in three-dimensions as shown in [Figure 2.20 B](RunningAltAnalyze#figure-220). The percentage of variance explained for each component is annotated in the component label. The top correlated and anti-correlated genes associated with the top four principal components are stored in the folder DataPlots/PCA.txt and can optionally be stored as an available gene set for other downstream analyses by entering a name for the analysis in the GUI.
+
+## Lineage Analysis and Sample Classification
+
+This menu provides a number of flexible options for classifying samples relative to either (A) pre-compiled tissue/cell type references built from various transcriptome measurement platforms or (B) relative to a user supplied set of reference measurements. For tissue and cell-type classification, the LineageProfiler algorithm is employed, in which each loaded sample is matched to a set of tissue-specific markers determined from AltAnalyze’s MarkerFinder algorithm and then correlated to all available compendium cell type or tissue expression values. Although the overall correlation (Pearson correlation coefficient) between distinct platforms may be low (e.g., RNA-Seq versus exon array profiles), these sample specific correlations most typically are accurate, especially where many distinct sample types are being compared (manuscript in preparation). Results are output as a lineage correlation heatmap and as a WikiPathway network for lineage differentiation (**DataPlots** folder). The results in these files are z-scores derived from the distribution of observed correlations for all samples analyzed in a given experiment.
+
+In addition to lineage classification, this algorithm can be applied to custom references and even distinct gene-models, discovered using the `LineageProfilerIterate.py` script provided with AltAnalyze. Using this method, samples can be classified using user-supplied references for all analyzed genes or subsets of gene-models provided in a gene-model file. Additional information on these methods, example workflows and example files can be found in [Lineage Profiler](LineageProfiler) and [Sample Classification](SampleClassification).
