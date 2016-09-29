@@ -656,4 +656,16 @@ PCA is applied only to the significantly differentially regulated gene set, by d
 
 ### Lineage Profiler Analysis
 
+Lineage Profiler is a new method introduced in AltAnalyze version 2.07. This algorithm correlates user supplied sample expression profiles with previously collected expression profiles from a large compendium of publicly available cell types and tissues (aka lineages). The underlying lineage data is biased towards adult, fetal and progenitor cell types arising throughout differentiation, as opposed to disease states or cell lines. It is capable of characterizing both microarray and RNA-Seq datasets for a diverse database of cell lineages.
+
+The compendium itself is built on top of either exon or 3’array publically available datasets (human and mouse) combined from a large number of studies. From the entire compendium dataset, only the top 60 cell-specific markers are used for the lineage correlation analysis (see [AltDatabase/EnsMart65/uclidea/Hs/Hs_exon_tissue-specific_protein_coding.txt](AltDatabase)). The top markers are selected during the LineageProfiler database build process, based on their overall expression correlation to a specific-cell type relative to all other cell types examined. See [Lineage Profiler](LineageProfiler) for additional details on the algorithm.
+
+Three main output files are currently provided by LineageProfiler: (1) sample-to-cell type correlation statistic flat-files, (2) hierarchically clustered heatmap of correlation statistics and (3) visualization of the correlation statics along a comprehensive lineage network. The primary statistic used form these analyses is a Z score calculated from the distribution of Pearson correlation coefficients for each user supplied RNA-profile to all analyzed lineages.
+
+The correlation statistics flat-files are produced by LineageProfiler: (A) Pearson-correlation coefficients (ExpressionOutput/LineageCorrelations-**<dataset_name>**.txt), (B) derived Z scores (ExpressionOutput/LineageCorrelations-**<dataset_name>**-zscores.txt) and (C) average Z scores for each biological group (ExpressionOutput/Clustering/LineageCorrelations-**<dataset_name>**-zscores-groups.txt). These files are all tab-delimited text files that can be easily explored in a spreadsheet viewer, such as Excel.
+
+The hierarchically clustered heatmap output (2) is based on file (B). An example of this output is shown in [Figure 2.19 B](RunningAltAnalyze#figure-219). This output is particularly useful for identifying changes in lineage associations during developmental transitions.
+
+To further understand which cell fate decisions or lineage pathways are regulated in particular biological conditions, visualization along a comprehensive lineage network is provided (3) derived from file (C). An example of this output is shown in [Figure 2.19 A](RunningAltAnalyze#figure-219). The lineage network is a community-curated network posted at [WikiPathways](http://wikipathways.org/index.php/Pathway:WP2062). This network is visualized using the WikiPathways API (`Wikipathways_webservice.py > viewLineageProfilerResults()`). When running AltAnalyze from source-code, this function requires installation of the lxml library.
+
 # Additional à la carte Analyses
