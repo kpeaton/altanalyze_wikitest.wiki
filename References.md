@@ -2,21 +2,21 @@
 
 1. <a name="Cline2007"></a>Cline MS, *et al.* (2007) Integration of biological networks and gene expression data using Cytoscape. *Nat Protoc* 2(10):2366-2382.
 
-2. <a name="Hubbard2007"></a>Hubbard TJ, *et al.* (2007) Ensembl 2007. *Nucleic Acids Res* 35(Database issue):D610-617.
+1. <a name="Hubbard2007"></a>Hubbard TJ, *et al.* (2007) Ensembl 2007. *Nucleic Acids Res* 35(Database issue):D610-617.
 
-3. <a name="Karolchik2008"></a>Karolchik D, *et al.* (2008) The UCSC Genome Browser Database: 2008 update. *Nucleic Acids Res* 36(Database issue):D773-779.
+1. <a name="Karolchik2008"></a>Karolchik D, *et al.* (2008) The UCSC Genome Browser Database: 2008 update. *Nucleic Acids Res* 36(Database issue):D773-779.
 
-4. <a name="Salomonis2007"></a>Salomonis N, *et al.* (2007) GenMAPP 2: new features and resources for pathway analysis. *BMC Bioinformatics* 8:217.
+1. <a name="Salomonis2007"></a>Salomonis N, *et al.* (2007) GenMAPP 2: new features and resources for pathway analysis. *BMC Bioinformatics* 8:217.
 
-5. <a name="vanIersel2008"></a>van Iersel MP, *et al.* (2008) Presenting and exploring biological pathways with PathVisio. *BMC Bioinformatics* 9:399.
+1. <a name="vanIersel2008"></a>van Iersel MP, *et al.* (2008) Presenting and exploring biological pathways with PathVisio. *BMC Bioinformatics* 9:399.
 
-6. <a name="Srinivasan2005"></a>Srinivasan K, *et al.* (2005) Detection and measurement of alternative splicing using splicing-sensitive microarrays. *Methods* 37(4):345-359.
+1. <a name="Srinivasan2005"></a>Srinivasan K, *et al.* (2005) Detection and measurement of alternative splicing using splicing-sensitive microarrays. *Methods* 37(4):345-359.
 
-7. <a name="Gardina2006"></a>Gardina PJ, *et al.* (2006) Alternative splicing and differential gene expression in colon cancer detected by a whole genome exon array. *BMC Genomics* 7:325.
+1. <a name="Gardina2006"></a>Gardina PJ, *et al.* (2006) Alternative splicing and differential gene expression in colon cancer detected by a whole genome exon array. *BMC Genomics* 7:325.
 
-8. <a name="Purdom2008"></a>Purdom E, *et al.* (2008) FIRMA: a method for detection of alternative splicing from exon array data. *Bioinformatics* 24(15):1707-1714.
+1. <a name="Purdom2008"></a>Purdom E, *et al.* (2008) FIRMA: a method for detection of alternative splicing from exon array data. *Bioinformatics* 24(15):1707-1714.
 
-9. <a name="Ule2005"></a>Ule J, *et al.* (2005) Nova regulates brain-specific splicing to shape the synapse. *Nat Genet* 37(8):844-852.
+1. <a name="Ule2005"></a>Ule J, *et al.* (2005) Nova regulates brain-specific splicing to shape the synapse. *Nat Genet* 37(8):844-852.
 
 1. <a name="Wheeler2002"></a>Wheeler R (2002) A method of consolidating and combining EST and mRNA alignments to a genome to enumerate supported splice variants. *Algorithms in Bioinformatics: Second International Workshop, Springer Berlin / Heidelberg* Volume 2452/2002:201–209.
 
@@ -26,6 +26,6 @@
 
 1. <a name="Xing2008"></a>Xing Y, *et al.* (2008) MADS: a new and improved method for analysis of differential alternative splicing by exon-tiling microarrays. *Rna* 14(8):1470-1479.
 
-
+1. <a name="Nestorowa2016"></a>Nestorowa S, *et al.* (2016) [A single-cell resolution map of mouse hematopoietic stem and progenitor cell differentiation.](https://www.ncbi.nlm.nih.gov/pubmed/27365425) *Blood* 128(8):e20-31.
 
 1. <a name="Lockstone2011"></a>Lockstone HE, (2011) [Exon array data analysis using Affymetrix power tools and R statistical software.](http://bib.oxfordjournals.org/content/12/6/634) *Brief Bioinform* 12(6):634-644.
