@@ -561,47 +561,41 @@ The fifth file type, saved to the folder “GO-Elite/input” are differentially
 
 These results are produced from all features (RNA-Seq reads or probe sets) that may suggest alternative splicing, alterative promoter regulation, or any other variation relative to the gene expression for that gene (derived from comparisons file). When the user chooses to either analyze all groups rather than just pairwise comparisons or both, the same output files will be produced but report MiDAS p-values comparing all conditions and the maximum possible splicing index fold between all conditions (see [Algorithm Descriptions](Algorithms#algorithm-description)). Each set of results corresponds to a single pairwise comparison (e.g., cancer vs. normal) and will be named with the group names you assigned. Four sets of results files are produced in the end:
 
-6)    RNA-Seq or probe set-level – Feature-level statistics, exon annotations, AS/APS annotations, and functional predictions (protein, domain and miRNA binding site).
+6. RNA-Seq or probe set-level – Feature-level statistics, exon annotations, AS/APS annotations, and functional predictions (protein, domain and miRNA binding site).
 
-7)    Gene-level – Gene-level summary of data in feature-level file.
+7. Gene-level – Gene-level summary of data in feature-level file.
 
-8)    Domain-level – Over-representation analysis of gene-level domain changes due alternative exon regulation.
+8. Domain-level – Over-representation analysis of gene-level domain changes due alternative exon regulation.
 
-9)    miRNA binding sites – Over-representation analysis of gene-level, predicted miRNA binding sites present in alternatively regulation exons.
+9. miRNA binding sites – Over-representation analysis of gene-level, predicted miRNA binding sites present in alternatively regulation exons.
 
-10) DomainGraph input file – Direct or inferred Affymetrix Exon 1.0 ST probe set IDs and summary statistics (see file #4) for analysis in DomainGraph. For non-exon arrays (e.g., RNA-Seq, Affymetrix junction or gene arrays), corresponding regulated exons are translated to the overlapping exon ID (see Section 8).
+10. DomainGraph input file – Direct or inferred Affymetrix Exon 1.0 ST probe set IDs and summary statistics (see file #4) for analysis in DomainGraph. For non-exon arrays (e.g., RNA-Seq, Affymetrix junction or gene arrays), corresponding regulated exons are translated to the overlapping exon ID (see [Analysis of AltAnalyze Results DomainGraph](ResultsAnalysis)).
 
-11) All processed splicing scores – Feature-level statistics (see file #4) above for all analyzed features (not just significant). This is in the same format as the DomainGraph export file (see file #7).
+11. All processed splicing scores – Feature-level statistics (see file #4) above for all analyzed features (not just significant). This is in the same format as the DomainGraph export file (see file #7).
 
-12) All feature-normalized intensities– (optional) Feature-level normalized intensities (see file #4) used to calculate splicing-index statistics or FIRMA fold changes for each sample. To obtain this file “Export all normalized intensities” option.
+12. All feature-normalized intensities– (optional) Feature-level normalized intensities (see file #4) used to calculate splicing-index statistics or FIRMA fold changes for each sample. To obtain this file “Export all normalized intensities” option.
 
-13) Summary statistics file – Global statistics, reporting the number of genes alternatively regulated, number differentially expressed and summary protein association information (e.g., mean regulated protein length).
+13. Summary statistics file – Global statistics, reporting the number of genes alternatively regulated, number differentially expressed and summary protein association information (e.g., mean regulated protein length).
 
- 
+Each file is a tab delimited text file that can be opened, sorted and filtered in a spreadsheet program.  These files are saved to the user-defined output directory under “**AltResults/AlternativeOutput**”, all with the same prefix (pairwise group comparisons). AltAnalyze will analyze all pairwise comparisons in succession and combine the feature-level and gene-level results into two additional separate files (named based on the splicing algorithm chosen).
 
-Each file is a tab delimited text file that can be opened, sorted and filtered in a spreadsheet program.  These files are saved to the user-defined output directory under “AltResults/AlternativeOutput”, all with the same prefix (pairwise group comparisons). AltAnalyze will analyze all pairwise comparisons in succession and combine the feature-level and gene-level results into two additional separate files (named based on the splicing algorithm chosen).
+### Feature- and Gene-Level Alternative Exon Result Files
 
- 
+The feature-level file contains alternative exon data for either one probe set (exon-array), exon/junction IDs or reciprocal junctions (RNA-Seq and junction arrays). See [Protein Direction Indicator](ProteinDirectionIndicator) for more information on these fields. In general, this file includes:
 
-Feature- and Gene-Level Alternative Exon Result Files
-
-The feature-level file contains alternative exon data for either one probe set (exon-array), exon/junction IDs or reciprocal junctions (RNA-Seq and junction arrays). More information on these fields can be found at http://code.google.com/p/altanalyze/wiki/ProteinDirectionIndicator. In general, these file include:
-
-    Gene and feature annotations (e.g., description, symbol, exon/junction or probe set ID, feature exon ID, transcript clusters, links to Ensembl/UCSC exons, ordered exon-region IDs).
-    Mean feature expression values for the regulated feature(s).
-    Gene expression changes and baseline expression.
-    Statistical results (e.g., splicing-index score, deviation value, normalized intensity p-value, adjusted normalized intensity p-value, MiDAS p-values, raw feature p-value).
-    Alternative exon annotations (e.g., splicing-events, alternative promoters, alternative annotation confidence score).
-    Protein- and microRNA-level associations (e.g., associated IDs, sequence, pattern of regulation, regulated domains/microRNA binding sites).
-    Genomic coordinates of the regulated exon or pairs of reciprocal junctions regulated.
+- Gene and feature annotations (e.g., description, symbol, exon/junction or probe set ID, feature exon ID, transcript clusters, links to Ensembl/UCSC exons, ordered exon-region IDs).
+- Mean feature expression values for the regulated feature(s).
+- Gene expression changes and baseline expression.
+- Statistical results (e.g., splicing-index score, deviation value, normalized intensity p-value, adjusted normalized intensity p-value, MiDAS p-values, raw feature p-value).
+- Alternative exon annotations (e.g., splicing-events, alternative promoters, alternative annotation confidence score).
+- Protein- and microRNA-level associations (e.g., associated IDs, sequence, pattern of regulation, regulated domains/microRNA binding sites).
+- Genomic coordinates of the regulated exon or pairs of reciprocal junctions regulated.
 
 The gene-level file contains a summary of the data at the gene level, with each row representing a unique gene.  This file also includes:
 
-·      Gene Ontology and pathway information for each gene obtained from Ensembl.
+- Gene Ontology and pathway information for each gene obtained from Ensembl.
 
- 
-
-Protein Domain/Motif and miRNA Binding Site Over Representation Files
+### Protein Domain/Motif and miRNA Binding Site Over Representation Files
 
 Over-representation analyses, (files 3 and 4) have the same structure:
 
@@ -616,7 +610,7 @@ Over-representation analyses, (files 3 and 4) have the same structure:
 
  
 
-Comparison Evidence File
+### Comparison Evidence File
 
 A common question for biologists analyzing alternative exon profiles is which events are most likely true versus false positive predictions. RNA-Seq and junction microarrays allow for independent detection of alternative splicing events using only exon-junctions or only detected exons. The comparison evidence file examines results from the reciprocal junction analysis (ASPIRE or Linear Regression) and the single feature (exon or junction) analysis (splicing-index), to determine which events are predicted by both analyses or only be one. Those splicing-events predicted by both represented independently verified events that are most likely to represent valid known or novel alternative splicing events in the dataset. This file includes:
 
@@ -628,7 +622,7 @@ A common question for biologists analyzing alternative exon profiles is which ev
 
  
 
-Diagnostic and Exploratory Visualization Results
+## Diagnostic and Exploratory Visualization Results
 
 In addition to the results files listed in the previous sections, various image plots are produced by AltAnalyze to assess quality control (QC), cluster gene or sample profiles (clustering) and identify associated cell types represented in each sample (Lineage Profiler). All plots are saved to the folder DataPlots in the user-defined output directory. Unlike the other AltAnalyze methods, these analyses require the installation of non-default Python packages if running directly from the Python source-code (see Section 1.5). However, these dependencies are already included in the OS specific binary distributions.
 
