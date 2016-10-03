@@ -29,3 +29,5 @@
 1. <a name="Nestorowa2016"></a>Nestorowa S, *et al.* (2016) [A single-cell resolution map of mouse hematopoietic stem and progenitor cell differentiation.](https://www.ncbi.nlm.nih.gov/pubmed/27365425) *Blood* 128(8):e20-31.
 
 1. <a name="Lockstone2011"></a>Lockstone HE (2011) [Exon array data analysis using Affymetrix power tools and R statistical software.](http://bib.oxfordjournals.org/content/12/6/634) *Brief Bioinform* 12(6):634-644.
+
+1. <a name="Singer2015"></a>Singer E, *et al.* (2015) [Reactive oxygen species-mediated therapeutic response and resistance in glioblastoma](http://www.nature.com/cddis/journal/v6/n1/full/cddis2014566a.html) *Cell Death Dis* 6:e1601.
