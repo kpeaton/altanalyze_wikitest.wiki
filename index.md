@@ -28,8 +28,8 @@
 
 - [3.1 Default Methods](Algorithms#default-methods)
 - [3.2 Algorithm Descriptions](Algorithms#algorithm-descriptions)
-- [3.3 Probe set Filtering](Algorithms#probe-set-filtering)
-- [3.4 Constitutive and gene expression calculation](Algorithms#constitutive-and-gene-expression-calculation)
+- [3.3 Probe Set Filtering](Algorithms#probe-set-filtering)
+- [3.4 Constitutive and Gene Expression Calculation](Algorithms#constitutive-and-gene-expression-calculation)
 - [3.5 Alternative Splicing Prediction](Algorithms#alternative-splicing-prediction)
 - [3.6 Protein/RNA Inference Analysis](Algorithms#proteinrna-inference-analysis)
 - [3.7 Gene Annotation Assignment](Algorithms#gene-annotation-assignment)

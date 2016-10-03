@@ -71,7 +71,7 @@ There are many options in AltAnalyze, which allow the user to customize their ou
     ### Figure 2.7
     ![](images/exonAnalysisParametersGUI.png)
 
-    **Select summarization and filtering options:** Splicing analysis options for (Left) RNA-Seq or junction arrays and (Right) exon arrays (e.g., Exon 1.0 and gene 1.0).
+    **Select alternative exon analysis options:** Splicing analysis options for (Left) RNA-Seq or junction arrays and (Right) exon arrays (e.g., Exon 1.0 and gene 1.0).
     ***
 
 8. **Assigning groups to samples** – When analyzing a dataset for the first time, the user will need to establish which samples correspond to which groups. Type in the name of the group adjacent to each sample name from in your dataset ([Figure 2.8 Left](RunningAltAnalyze#figure-28)). When selecting batch-effect correction (**combat**), an additional menu similar to the group annotation will appear afterwards asking the user to enter the batch effect for each one. For **single-cell datasets** or other datasets where you wish to predict de novo groups, select the **Run de novo cluster prediction (ICGS) to discover groups** option to discover clustered sample groups for further analysis in AltAnalyze (see Step #11 below and [Algorithm Descriptions](Algorithms#algorithm-descriptions) for details.)
