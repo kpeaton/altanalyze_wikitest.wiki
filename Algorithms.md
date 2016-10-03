@@ -70,7 +70,7 @@ Although the core FIRMA methods are the same as the original implementation in R
 
 1. The standard AltAnalyze core, extended, or full probe set definitions define the probe composition of each gene, rather than the Affymetrix transcript cluster definitions. Thus, each probe must correspond to a single Ensembl gene to be analyzed.  
 
-2. While FIRMA scores for each sample and probe set are calculated, only summary statistics are reported in the standard AltAnalyze output files. This statistic is the average FIRMA score for all samples in the experimental group minus the average of the FIRMA scores in the designated baseline group. If no comparisons are specified, the two groups with the largest difference in scores are reported.  
+2. While FIRMA scores for each sample and probe set are calculated, only summary statistics are reported in the standard AltAnalyze output files. This statistic is the average FIRMA score for all samples in the experimental group minus the average of the FIRMA scores in the designated baseline group. If no comparisons are specified, the two groups with the largest difference in scores are reported.
 
 3. FIRMA scores are organized into groups for calculation of summary statistics (FIRMA fold change and t-test p-values). However, scores for each probe set and sample can be optionally exported.  
 
@@ -104,9 +104,9 @@ For exon-exon sensitive junction platforms (RNA-Seq, HJAY, MJAY, AltMouse), the 
 > I<sub>1</sub> = baseline_ratio1/(baseline_ratio1+baseline_ratio2)  
 > I<sub>2</sub> = experimental_ratio1/(experimental_ratio1+experimental_ratio2)
 >
-> in<sub>1</sub> = ((R<sub>ex</sub>-1.0)*R<sub>in</sub>)/(R<sub>ex</sub>-R<sub>in</sub>)  
+> in<sub>1</sub> = ((R<sub>ex</sub>-1.0)\*R<sub>in</sub>)/(R<sub>ex</sub>-R<sub>in</sub>)  
 > in<sub>2</sub> = (R<sub>ex</sub>-1.0)/(R<sub>ex</sub>-R<sub>in</sub>)  
-> dI = -1*((in<sub>2</sub>-in<sub>1</sub>)+(I<sub>2</sub>-I<sub>1</sub>))/2.0
+> dI = -1\*((in<sub>2</sub>-in<sub>1</sub>)+(I<sub>2</sub>-I<sub>1</sub>))/2.0
 
 If (R<sub>in</sub>>1 and R<sub>ex</sub><1) or (R<sub>in</sub><1 and R<sub>ex</sub>>1) and the absolute dI score is greater than the user supplied threshold (default is 0.2), then the dI is retained for the next step in the analysis. By default, AltAnalyze will calculate a one-way ANOVA p-value for the sample ASPIRE scores (relative to the compared condition group means) and a false-discovery rate p-value of this one-way ANOVA (Benjamin-Hochberg). In place of these statics, the user can choose to perform a permutation analysis of the raw input data to determine the likelihood of each ASPIRE score occurring by chance alone. This permutation p-value is maximally informative when the number of experimental replicates is > 3. This permutation p-value is calculated by first storing all possible combinations of the two group comparisons. For example, if there are 4 samples (A-D) corresponding to the control group and 5 (E-H) samples in the experimental group, then all possible combinations of 4 and 5 samples would be stored (e.g, [B, C, G, H] and [A, D, E, F]). For each permutation set, ASPIRE scores were re-calculated and stored for all of these combinations. The permutation p-value is the number of times that the absolute value of a permutation ASPIRE score is greater than or equal to the absolute value of the original ASPIRE score (value = x) divided by the number of possible permutations that produced a valid ASPIRE score ((R<sub>in</sub>>1 and R<sub>ex</sub><1) or (R<sub>in</sub><1 and R<sub>ex</sub>>1)). If this p-value is less than user defined threshold, or x<2 (since some datasets have a small number of samples and thus little power for this analysis), the reciprocal junctions are reported.
 
