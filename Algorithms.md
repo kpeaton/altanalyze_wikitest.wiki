@@ -4,6 +4,7 @@ Multiple algorithms are available in AltAnalyze to identify individual features 
 
 The default options are stored in external text files in the folder “Config” as “defaults-expr.txt”, “defaults-alt_exon.txt”, and “defaults-funct.txt”.
 
+| --------------------- | ------------------------------------------------------ |
 | defaults-expr.txt     | Default expression analysis options (Figure 2.4)       |
 | defaults-alt_exon.txt | Default alternative exon analysis options (Figure 2.5) |
 | defaults-funct.txt    | Default functional analysis options (Figure 2.5)       |
