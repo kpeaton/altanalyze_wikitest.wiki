@@ -118,7 +118,49 @@ When working with the same type of reciprocal junction data as ASPIRE, a linear 
 
 ## Ri-PSI: Reciprocal isoform-Percent Spliced In
 
+Ri-PSI is a new splicing algorithm introduced in AltAnalyze version 2.0.9, designed to be maximally sensitive to known and novel valid isoform differences while remaining very stringent. The PSI algorithm is available for both RNA-Seq junction-sensitive analyses and HTA2.0 arrays. This algorithm is run by default in addition to other splicing analyses or from the **Predict Groups** menu option. The primary results are saved to AltResults/Alternative Output/\*species\*_RNASeq_top_alt_junctions-PSI.txt. Because this algorithm is focused on reciprocal junctions counts, which do not have to be normalized within each individual sample, the results tend to be higher confidence. Two statistical outputs are current provided with the PSI results: Analysis of variance (ANOVA) and pairwise moderated t-test analysis (PSI-pairwise file). Analysis of the PSI results file (removing annotation columns) as a typical expression input file in AltAnalyze (Process Expression file option) will generate additional statistics, while only considering cases where a measurement is reported and ignore samples were a blank is present. This algorithm examines the ratio of counts for a given junction relative to the sum of all known and minor junctions detected that it overlaps with in the genome ([Figure 3.2](Algorithms#figure-32)).
 
+### Figure 3.2
+![](images/percentSplicedInAlgorithm.png)
+
+**Percent Spliced In Algorithm:** AltAnalyze provides a novel implementation of the Percent Spliced In (PSI) algorithm, which calculates the inclusion of a given exon only using exon-exon junction data. (A-B) Both known and novel junctions are considered, with the background expression of each junction being equivalent to the summation of reads in a given sample for all genomic overlapping junctions. Samples or cells with insufficient detection of junctions within the junction genomic interval are ignored for statistical evaluation due to RNA-Seq coverage depth sensitivity. This coverage depth restriction options allows for more accurate evaluation of splicing in single-cell RNA-Seq where detection of a given junction is highly inconsistent.
+***
+
+Both the numerator and denominator are incremented by 1 count, to ensure non-zero ratios. Thus, the maximal ratio can be 1 and then minimum must be greater than zero. Because the algorithm compares all possible pairwise reciprocal isoforms, it is possible for two minor isoforms to be compared. For this reason, the maximum expression of the minor isoform compared to the maximum expression of the most highly expressed junction for that gene is also reported in a secondary result field (**Max Inclusion PSI**). Results with a maximum difference between the **Minimum number of samples differing** indicated in the **Predict Groups** menu (optional), will be additionally filtered for at least a 0.25 difference in PSI between samples. Currently, splicing event type and functional predictions are not included in these results, but will be in later versions. Although comparison statistics are currently not generated from these results, a file written to the same output folder with the suffix **PSI-ANOVA.txt** with all splice events possessing an ANOVA p<0.05 are reported. These results are used for the automated **Sashimi-Plot** visualization, if associated BAM files are present in the same directory as the input RNA-Seq BED files.
+
+## External Alternative Exon Analysis File Import
+
+In addition to providing several alternative exon analysis algorithms options in AltAnalyze (MiDAS, FIRMA, splicing-index), users can import Affymetrix alternative exon results from other programs for downstream functional annotation analyses. These analyses consist of alternative exon annotation (alternative splicing and alternative promoter selection), protein isoform, protein domain and microRNA binding site disruption analysis and pathway over-representation. Two options for external probe set analysis are now available:
+
+1. Annotation of third party alternative exon data in AltAnalyze
+
+2. Restricted analysis of probe sets using a pre-defined list
+
+Both options are conceptually similar; provide AltAnalyze with a list of probe sets and optionally statistics, and AltAnalyze will return alternative exon statistics (option 2) and/or functional annotations for the input probe sets (option 1 and 2).
+
+### Option 1 – Import and annotation of third party probe set results
+
+For this option, no raw data is required (e.g., CEL files or expression values) just a list of probe sets of interest. This option is simply available by selecting the main analysis option “Annotate External Results” and selecting a tab-delimited probe set list. The probe sets supplied in this list can be produced by any alternative exon analysis program the user prefers, as long as the output is exon-level Affymetrix probe sets. Users can provide direct output files from JETTA or provide results in a more generic format, consisting of regulated probe sets and result statistics (optional).
+
+The generic file format for alternative exon results import is:
+
+1. (Column 1) Probe set ID (**required**)
+
+2. (Column 2) Alternative-exon fold  (**optional**)
+
+3. (Column 3) Alternative-exon p-value  (**optional**)
+
+4. (Column 4-100) Ignored data  (**optional**)
+
+In addition to this generic format, results from the program JETTA can also be directly imported. Since this method produces two p-values for the MADS algorithm, the smallest of the two p-values is used. The results from this analysis are typical AltAnalyze result files, including input for DomainGraph and include any alternative exon statistics supplied with the probe set list.
+
+### Option 2 – Restricted probe set analysis (Advanced Feature)
+
+This option can be performed with any of the main AltAnalyze analysis options (e.g., Process CEL Files, Expression Files or AltAnalyze Filtered). It is triggered by supplying a list of probe sets for each comparison of interest in the directory “filtering” in the AltAnalyze program directory (AltAnalyze_v1release/AltDatabase/filtering). The restricted filtering files are tab-delimited text files containing the corresponding exon probe set ID (Column 1) and optionally exon statistics and annotations (Columns 1-100). While the statistics and annotations provided in the restricted filtering file are not used for any computation, they are appended as extra columns in the alternative exon results file. Multiple files, corresponding to specific biological comparisons (e.g., Tumor_vs_wild-type) can exist in this folder and only those files who’s name matches the comparison name will be matched and used for restricted analysis. For example, if biological sample groups A, B and C are being compared, to filter C_vs_A, the restricted probe set file must be named C_vs_A.txt. Note: If the user enters any filters (e.g., maximum DABG p value threshold, minimum alternative exon score), these will further restrict which “significant” probe sets are reported. To report all probe sets found in the AltAnalyze database, make sure to set all thresholds to the minimum or maximum value (e.g., `--dabgp 1 --rawexp 1 --altp 1 --probetype full --altscore 1 --GEcutoff 10000` – see [Running AltAnalyze from the Command-Line](RunningAltAnalyze#running-altanalyze-from-the-command-line)). Alternatively, users working with the command-line interface can use the option `--returnAll` to automatically enter this minimum values (see [Running AltAnalyze from the Command-Line](RunningAltAnalyze#running-altanalyze-from-the-command-line)).
+
+## Domain/miR-BS Over-Representation Analysis
+
+A z-score is calculated to assess over-representation of specific protein sequence motifs (e.g., domains) and miR-BS’s found to overlap with a probe set or RNA-Seq (feature) that are alternatively regulated according to the AltAnalyze user analysis. This z-score is calculated by subtracting the expected number of genes in with a protein feature or miR-BS meeting the criterion (alternatively regulated with the user supplied thresholds) from the observed number of genes and dividing by the standard deviation of the observed number of genes. This z-score is a normal approximation to the hypergeometric distribution. This equation is expressed as:
 
 # Probe Set Filtering
 
