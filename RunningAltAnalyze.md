@@ -329,11 +329,11 @@ python AltAnalyze.py --input "/Mm_sample/input_list_small" --runGOElite yes
 
 ### Operating System Example Folder Locations
 
-* PC: `"C:/CELFiles"`
+- PC: `"C:/CELFiles"`
 
-* Mac OSX: `"/root/user/admin/CELFiles"`
+- Mac OSX: `"/root/user/admin/CELFiles"`
 
-* Linux: `"/hd3/home/admin/CELFiles"`
+- Linux: `"/hd3/home/admin/CELFiles"`
 
 ## Primary Analysis Variables
 
