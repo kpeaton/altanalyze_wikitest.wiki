@@ -300,8 +300,8 @@ python AltAnalyze.py --input "/Users/rma/tumors.txt" --image PCA
 
 ### Return colored WikiPathways ONLY
 ```
-python AltAnalyze.py --input /Users/test/input/differentiation.txt --image WikiPathways
-  --mod Ensembl --species Hs --wpid WP536
+python AltAnalyze.py --input /Users/test/input/differentiation.txt
+  --image WikiPathways --mod Ensembl --species Hs --wpid WP536
 ```
 
 ### Run GO-Elite ONLY
