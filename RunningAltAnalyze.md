@@ -192,13 +192,13 @@ In addition to using the default AltAnalyze graphical user interface (GUI), AltA
 
 For detailed examples, flag descriptions, default values and associated information, see [Running AltAnalyze from Command Line Interface](CommandLineMode).
 
-## Downloading and installing a species-specific database (mouse)
+### Downloading and installing a species-specific database (mouse)
 ```
 python AltAnalyze.py --species Mm --update Official --version EnsMart62
   --additional all
 ```
 
-## Analyzing CEL files – Affymetrix 3’ array using default options and GO-Elite
+### Analyzing CEL files – Affymetrix 3’ array using default options and GO-Elite
 ```
 python AltAnalyze.py --species Mm --arraytype "3'array" --celdir "C:/CELFiles"
   --groupdir "C:/CELFiles/groups.CancerCompendium.txt"
@@ -207,7 +207,7 @@ python AltAnalyze.py --species Mm --arraytype "3'array" --celdir "C:/CELFiles"
   --returnPathways all
 ```
 
-## Analyzing RNA-Seq (RNASeq) data – BED files using default options
+### Analyzing RNA-Seq (RNASeq) data – BED files using default options
 ```
 python AltAnalyze.py --species Mm --platform RNASeq --bedDir "C:/BEDFiles"
   --groupdir "C:/BEDFiles/groups.CancerCompendium.txt"
@@ -215,7 +215,7 @@ python AltAnalyze.py --species Mm --platform RNASeq --bedDir "C:/BEDFiles"
   --expname "CancerCompendium"
 ```
 
-## Analyzing CEL files – Exon 1.0 array using default options
+### Analyzing CEL files – Exon 1.0 array using default options
 ```
 python AltAnalyze.py --species Mm --arraytype exon --celdir "C:/CELFiles"
   --groupdir "C:/CELFiles/groups.CancerCompendium.txt"
@@ -223,41 +223,93 @@ python AltAnalyze.py --species Mm --arraytype exon --celdir "C:/CELFiles"
   --expname "CancerCompendium"
 ```
 
-## Analyzing Filtered Expression file – RNA-Seq using custom options
-    python AltAnalyze.py --species Mm --platform RNASeq –-filterdir "C:/BEDFiles" --altpermutep 1 --altp 1 --altpermute yes --additionalAlgorithm none --altmethod linearregres --altscore 2 --removeIntronOnlyJunctions yes
+### Analyzing Filtered Expression file – RNA-Seq using custom options
+```
+python AltAnalyze.py --species Mm --platform RNASeq –-filterdir "C:/BEDFiles"
+  --altpermutep 1 --altp 1 --altpermute yes --additionalAlgorithm none
+  --altmethod linearregres --altscore 2 --removeIntronOnlyJunctions yes
+```
 
-## Analyzing CEL files – Exon 1.0 array using custom options
-    python AltAnalyze.py --species Hs --arraytype exon --celdir "C:/CELFiles" --output "C:/CELFiles" --expname "CancerCompendium" --runGOElite no --dabgp 0.01 --rawexp 100 --avgallss yes ––noxhyb yes --analyzeAllGroups "all groups" ––GEcutoff 4 --probetype core --altp 0.001 --altmethod FIRMA ––altscore 8 --exportnormexp yes ––runMiDAS no --ASfilter yes --mirmethod "two or more" --calcNIp yes
+### Analyzing CEL files – Exon 1.0 array using custom options
+```
+python AltAnalyze.py --species Hs --arraytype exon --celdir "C:/CELFiles"
+  --output "C:/CELFiles" --expname "CancerCompendium" --runGOElite no --dabgp 0.01
+  --rawexp 100 --avgallss yes ––noxhyb yes --analyzeAllGroups "all groups"
+  ––GEcutoff 4 --probetype core --altp 0.001 --altmethod FIRMA ––altscore 8
+  --exportnormexp yes ––runMiDAS no --ASfilter yes --mirmethod "two or more"
+  --calcNIp yes
+```
 
-## Analyzing CEL files – HJAY array using custom options
-    python AltAnalyze.py --species Hs --arraytype junction --celdir "C:/CELFiles" --output "C:/CELFiles" --expname "CancerCompendium" --runGOElite no --dabgp 0.01 --rawexp 100 --avgallss yes ––noxhyb yes --analyzeAllGroups "all groups" ––GEcutoff 4 --probetype core --altp 0.001 –altmethod "linearregres" ––altscore 8 --exportnormexp yes ––runMiDAS no --ASfilter yes --mirmethod "two or more" --calcNIp yes --additionalAlgorithm FIRMA ––additionalScore 8
+### Analyzing CEL files – HJAY array using custom options
+```
+python AltAnalyze.py --species Hs --arraytype junction --celdir "C:/CELFiles"
+  --output "C:/CELFiles" --expname "CancerCompendium" --runGOElite no --dabgp 0.01
+  --rawexp 100 --avgallss yes ––noxhyb yes --analyzeAllGroups "all groups"
+  ––GEcutoff 4 --probetype core --altp 0.001 –altmethod "linearregres" ––altscore 8
+  --exportnormexp yes ––runMiDAS no --ASfilter yes --mirmethod "two or more"
+  --calcNIp yes --additionalAlgorithm FIRMA ––additionalScore 8
+```
 
-## Analyzing Expression file – Gene 1.0 array using default options, without GO-Elite
-    python AltAnalyze.py --species Mm --arraytype gene --expdir "C:/CELFiles/ExpressionInput/exp.CancerCompendium.txt" --groupdir "C:/CELFiles/groups.CancerCompendium.txt" --compdir "C:/CELFiles/comps.CancerCompendium.txt" --statdir "C:/CELFiles/ExpressionInput/stats.CancerCompendium.txt" --output "C:/CELFiles"
+### Analyzing Expression file – Gene 1.0 array using default options, without GO-Elite
+```
+python AltAnalyze.py --species Mm --arraytype gene
+  --expdir "C:/CELFiles/ExpressionInput/exp.CancerCompendium.txt"
+  --groupdir "C:/CELFiles/groups.CancerCompendium.txt"
+  --compdir "C:/CELFiles/comps.CancerCompendium.txt"
+  --statdir "C:/CELFiles/ExpressionInput/stats.CancerCompendium.txt"
+  --output "C:/CELFiles"
+```
 
-## Analyzing Filtered Expression file – Exon 1.0 array using default options
-    python AltAnalyze.py --species Hs --arraytype exon --filterdir "C:/CELFiles/Filtered/Hs_Exon_prostate_vs_lung.p5_average.txt" --output "C:/CELFiles"
+### Analyzing Filtered Expression file – Exon 1.0 array using default options
+```
+python AltAnalyze.py --species Hs --arraytype exon
+  --filterdir "C:/CELFiles/Filtered/Hs_Exon_prostate_vs_lung.p5_average.txt"
+  --output "C:/CELFiles"
+```
 
-## Annotate External Probe set results – Exon 1.0 array using default options
-    python AltAnalyze.py --species Rn --arraytype exon --annotatedir "C:/JETTA_Results/Hs_tumor_progression.txt" --output "C:/JETTA_Results" --runGOElite yes
+### Annotate External Probe set results – Exon 1.0 array using default options
+```
+python AltAnalyze.py --species Rn --arraytype exon
+  --annotatedir "C:/JETTA_Results/Hs_tumor_progression.txt"
+  --output "C:/JETTA_Results" --runGOElite yes
+```
 
-## Filter AltAnalyze results with predefined IDs using default options
-    python AltAnalyze.py --species Mm --arraytype gene --celdir "C:/CELFiles" --output "C:/CELFiles" --expname "CancerCompendium" --returnAll yes
+### Filter AltAnalyze results with predefined IDs using default options
+```
+python AltAnalyze.py --species Mm --arraytype gene --celdir "C:/CELFiles"
+  --output "C:/CELFiles" --expname "CancerCompendium" --returnAll yes
+```
 
-## Run Lineage Profiler ONLY
-    python AltAnalyze.py --input "/Users/rma/tumors.txt" --runLineageProfiler yes --vendor Affymetrix --platform "3'array" --species Mm
+### Run Lineage Profiler ONLY
+```
+python AltAnalyze.py --input "/Users/rma/tumors.txt" --runLineageProfiler yes
+  --vendor Affymetrix --platform "3'array" --species Mm
+```
 
-## Run Hierarchical Clustering ONLY
-    python AltAnalyze.py --input "/Users/filtered/pluripotency.txt" --image hierarchical --row_method average --column_method single --row_metric cosine --column_metric euclidean --color_gradient red_white_blue --transpose False
+### Run Hierarchical Clustering ONLY
+```
+python AltAnalyze.py --input "/Users/filtered/pluripotency.txt" --image hierarchical
+  --row_method average --column_method single --row_metric cosine
+  --column_metric euclidean --color_gradient red_white_blue --transpose False
+```
 
-## Run Principal Component Analysis ONLY
-    python AltAnalyze.py --input "/Users/rma/tumors.txt" --image PCA
+### Run Principal Component Analysis ONLY
+```
+python AltAnalyze.py --input "/Users/rma/tumors.txt" --image PCA
+```
 
-## Return colored WikiPathways ONLY
-    python AltAnalyze.py --input /Users/test/input/differentiation.txt --image WikiPathways --mod Ensembl --species Hs --wpid WP536
+### Return colored WikiPathways ONLY
+```
+python AltAnalyze.py --input /Users/test/input/differentiation.txt --image WikiPathways
+  --mod Ensembl --species Hs --wpid WP536
+```
 
-## Run GO-Elite ONLY
-    python AltAnalyze.py --input "/Mm_sample/input_list_small" --runGOElite yes --denom "/Mm_sample/denominator" –-output "/Mm_sample" --mod Ensembl --species Mm --returnPathways all
+### Run GO-Elite ONLY
+```
+python AltAnalyze.py --input "/Mm_sample/input_list_small" --runGOElite yes
+  --denom "/Mm_sample/denominator" –-output "/Mm_sample" --mod Ensembl --species Mm
+  --returnPathways all
+```
 
 (Operating System Example Folder Locations)
 
