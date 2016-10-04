@@ -229,9 +229,11 @@ python AltAnalyze.py --species Mm --arraytype exon --celdir "C:/CELFiles"
 
 ### Analyzing Filtered Expression file - RNA-Seq using custom options
 
-`python AltAnalyze.py --species Mm --platform RNASeq --filterdir "C:/BEDFiles"
+```javascript
+python AltAnalyze.py --species Mm --platform RNASeq --filterdir "C:/BEDFiles"
   --altpermutep 1 --altp 1 --altpermute yes --additionalAlgorithm none
-  --altmethod linearregres --altscore 2 --removeIntronOnlyJunctions yes`
+  --altmethod linearregres --altscore 2 --removeIntronOnlyJunctions yes
+```
 
 ### Analyzing CEL files - Exon 1.0 array using custom options
 
