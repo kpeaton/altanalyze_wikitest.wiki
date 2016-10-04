@@ -56,7 +56,7 @@ Upon completion, `ExonArrayAffyRules.py`:
 
 3. Each probe sets is then aligned to exon clusters, regions, retained introns, constitutive exon regions and splicing annotations for that gene. In addition to splicing annotations from `EnsemblImport.py`, splicing annotations from the UCSC genome annotation file “knownAlt.txt” (found in the same server directory at UCSC as “all_mRNA.txt”) using the program `alignToKnownAlt.py`, are aligned to these probe sets. If a probe set does not align to an `Ensemblmport.py` defined exon or intron and is upstream of the first exon or downstream of the last exon, the probe set is assigned a UTR annotation (e.g., U1.1). All aligning probe sets are annotated based on the exon cluster number and the relative position of that probe set in the exon cluster, based on relative 5’ genomic start (e.g., E2.1). This can mean that probe set E2.1 actually aligns to the second exon cluster in that gene in any of the exon regions (not necessarily the first exon region), if it is the most 5’ aligning.
 
-4. These probe set annotations are exported to the directory “AltDatabase/\*species\*/exon” with the filename “\*species\* _Ensembl_probesets.txt”. Exon block and region annotations for each probe set are designated in the AltAnalyze result file.
+4. These probe set annotations are exported to the directory “AltDatabase/\*species\*/exon” with the filename “\*species\*_Ensembl_probesets.txt”. Exon block and region annotations for each probe set are designated in the AltAnalyze result file.
 
 ## Junction Arrays
 
