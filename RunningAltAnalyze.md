@@ -229,7 +229,7 @@ python AltAnalyze.py --species Mm --arraytype exon --celdir "C:/CELFiles"
 
 ### Analyzing Filtered Expression file - RNA-Seq using custom options
 
-```dsconfig
+```
 python AltAnalyze.py --species Mm --platform RNASeq --filterdir "C:/BEDFiles"
   --altpermutep 1 --altp 1 --altpermute yes --additionalAlgorithm none
   --altmethod linearregres --altscore 2 --removeIntronOnlyJunctions yes
