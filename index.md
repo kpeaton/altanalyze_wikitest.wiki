@@ -36,12 +36,13 @@
 
 [4 Using R with AltAnalyze](UsingR)
 
-- [4.1 Configuring R](UsingR#configuring-r)
+- [4.1 Interactivity with R](UsingR#interactivity-with-r)
 
 [5 Software Infrastructure](SoftwareInfrastructure)
 
 - [5.1 Overview](SoftwareInfrastructure#overview)
 - [5.2 ExpressionBuilder Module](SoftwareInfrastructure#expressionbuilder-module)
+- [5.3 AltAnalyze Module](SoftwareInfrastructure#altanalyze-module)
 
 [6 Building AltAnalyze Annotation Files](BuildingAnnotationFiles)
 
