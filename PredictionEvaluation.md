@@ -10,6 +10,7 @@ Of the 109 probe sets linked to splicing events characterized by RT-PCR, 78 were
 
 ### Table 7.1
 
+| | | | | | | | | |
 |     | All | MADS p<0.05 | MADS p<0.01 | All | SF>2 | SP<0.05 | SP\|MP<0.05 |     |  
 | --- | --- | ----------- | ----------- | --- | ---- | ------- | ----------- | --- |  
 | TP  | 81  | 62          | 55          | 60  | 30   | 36      | 32          | 26  |  
