@@ -10,12 +10,12 @@ Of the 109 probe sets linked to splicing events characterized by RT-PCR, 78 were
 
 ### Table 7.1
 
- |     | All | MADS p<0.05 | MADS p<0.01 | All | SF>2 | SP<0.05 | SP\|MP<0.05 |     |
- | --- | --- | ----------- | ----------- | --- | ---- | ------- | ----------- | --- |
- | TP  | 81  | 62          | 55          | 60  | 30   | 36      | 32          | 26  |
- | FP  | 25  | 6           | 2           | 17  | 0    | 1       | 0           | 0   |
- | UD  | 1   | 1           | 1           | 1   | 0    | 1       | 1           | 0   |
- | FN  | 0   | 19          | 26          | 21  | 51   | 45      | 49          | 55  |
+|     | All | MADS p<0.05 | MADS p<0.01 | All | SF>2 | SP<0.05 | SP\|MP<0.05 |     |
+| --- | --- | ----------- | ----------- | --- | ---- | ------- | ----------- | --- |
+| TP  | 81  | 62          | 55          | 60  | 30   | 36      | 32          | 26  |
+| FP  | 25  | 6           | 2           | 17  | 0    | 1       | 0           | 0   |
+| UD  | 1   | 1           | 1           | 1   | 0    | 1       | 1           | 0   |
+| FN  | 0   | 19          | 26          | 21  | 51   | 45      | 49          | 55  |
 
 **Analysis of PTB shRNA verified splicing events with AltAnalyze:** The number of probe sets matched to different RT-PCR absence or presence calls for AS from an analysis of mouse PTB shRNA knockdown of a neuroblastoma cell line compared to empty vector shRNA knockdown using the Affymetrix Mouse 1.0 Exon array<sup>[\[Boutz2007\]](References#Boutz2007)</sup>.Results are shown for all probe sets (All), MADS p<0.05 or p<0.01 (after removing cross-hybridizing probes), AltAnalyze "core" probe sets (All) analyzed by RT-PCR, splicing-index fold change >2, splicing-index t-test p(SP)<0.05, MiDAS p(MP)<0.05 or combination of all three options (SF>2 & SP & MP<0.05 - default option) along with gene expression filtering (GEF) of <3 fold, for true positive (TP), false positive (FP), un-determined (UD), and false negative (FN) RT-PCR results. False negative probe set counts are relative to all original true positives experimentally identified, independent of whether they were considered by AltAnalyze.
 ***
