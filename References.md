@@ -20,11 +20,11 @@
 
 1. <a name="Wheeler2002"></a>Wheeler R (2002) A method of consolidating and combining EST and mRNA alignments to a genome to enumerate supported splice variants. *Algorithms in Bioinformatics: Second International Workshop, Springer Berlin / Heidelberg* Volume 2452/2002:201–209.
 
-1. <a name="Sugnet2006"></a>Sugnet CW, *et al.* (2006) Unusual intron conservation near tissue-regulated exons found by splicing microarrays. *PLoS Comput Biol* 2(1):e4.
+1. <a name="Sugnet2006"></a>Sugnet CW, *et al.* (2006) [Unusual intron conservation near tissue-regulated exons found by splicing microarrays.](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.0020004) *PLoS Comput Biol* 2(1):e4.
 
-1. <a name="Boutz2007"></a>Boutz PL, *et al.* (2007) A post-transcriptional regulatory switch in polypyrimidine tract-binding proteins reprograms alternative splicing in developing neurons. *Genes Dev* 21(13):1636-1652.
+1. <a name="Boutz2007"></a>Boutz PL, *et al.* (2007) [A post-transcriptional regulatory switch in polypyrimidine tract-binding proteins reprograms alternative splicing in developing neurons.](http://genesdev.cshlp.org/content/21/13/1636.short) *Genes Dev* 21(13):1636-1652.
 
-1. <a name="Xing2008"></a>Xing Y, *et al.* (2008) MADS: a new and improved method for analysis of differential alternative splicing by exon-tiling microarrays. *Rna* 14(8):1470-1479.
+1. <a name="Xing2008"></a>Xing Y, *et al.* (2008) [MADS: a new and improved method for analysis of differential alternative splicing by exon-tiling microarrays.](http://rnajournal.cshlp.org/content/14/8/1470.short) *Rna* 14(8):1470-1479.
 
 1. <a name="Nestorowa2016"></a>Nestorowa S, *et al.* (2016) [A single-cell resolution map of mouse hematopoietic stem and progenitor cell differentiation.](https://www.ncbi.nlm.nih.gov/pubmed/27365425) *Blood* 128(8):e20-31.
 
