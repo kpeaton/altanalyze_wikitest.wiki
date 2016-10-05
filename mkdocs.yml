@@ -1,4 +1,5 @@
-theme_dir: theme
+theme: sphinx_rtd_theme
+theme_dir: themes
 
 site_name: AltAnalyze
 site_description: Documentation for AltAnalayze
