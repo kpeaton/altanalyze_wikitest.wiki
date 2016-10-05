@@ -1,4 +1,4 @@
-theme: readthedocs
+theme_dir: theme
 
 site_name: AltAnalyze
 site_description: Documentation for AltAnalayze
