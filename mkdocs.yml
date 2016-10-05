@@ -1,5 +1,4 @@
-theme: sphinx_rtd_theme
-theme_dir: themes
+theme: readthedocs
 
 site_name: AltAnalyze
 site_description: Documentation for AltAnalayze
